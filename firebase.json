@@ -156,7 +156,7 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:live-streaming|livestreaming|livestream)/?$",
+        "regex": "(?i)^/(?:live-streaming|livestreaming|livestream|camera-rentals?(?:-boston)?)/?$",
         "destination": "/services/live-streaming",
         "type": 301
       },
@@ -276,7 +276,7 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:boston-audio-rentals?|audio-equipment-rentals?|audio-system-rentals?|sound-equipment-rentals?(?:-near-me)?|sound-equipment-in-ma|sound-system-services(?:-in-ma)?|sound-system-rentals?(?:-for-events)?|pa-system-rentals?)/?$",
+        "regex": "(?i)^/(?:boston-audio-rentals?|outdoor-audio-boston|rent-audio-equipment(?:-near-me)?|audio-equipment-rentals?|audio-system-rentals?|sound-equipment-rentals?(?:-near-me)?|sound-equipment-in-ma|sound-system-services(?:-in-ma)?|sound-system-rentals?(?:-for-events|-near-me)?|pa-system-rentals?)/?$",
         "destination": "/audio",
         "type": 301
       },
