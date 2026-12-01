@@ -303,226 +303,226 @@ function loadCmsProducts() {
       if (Array.isArray(parsed) && parsed.length > 0) {
         parsed.forEach((p) => {
           if (p.id === "small-audio") {
-            p.image = "assets/beantown/audio-package-small.png";
+            p.image = "assets/beantown/audio-package-small.webp";
           }
           if (p.id === "medium-audio") {
-            p.image = "assets/beantown/audio-package-medium.png";
+            p.image = "assets/beantown/audio-package-medium.webp";
           }
           if (p.id === "large-audio") {
-            p.image = "assets/beantown/audio-package-large.png";
+            p.image = "assets/beantown/audio-package-large.webp";
           }
           if (p.id === "powered-speakers") {
-            p.image = "assets/beantown/line-array-speakers.png";
+            p.image = "assets/beantown/line-array-speakers.webp";
           }
           if (p.id === "audio-monitors") {
-            p.image = "assets/beantown/stage-monitor.png";
+            p.image = "assets/beantown/stage-monitor.webp";
           }
           if (p.id === "audio-cables-stands") {
-            p.image = "assets/beantown/audio-cables-stands.png";
+            p.image = "assets/beantown/audio-cables-stands.webp";
           }
           if (p.id === "sub-thump18") {
-            p.image = "assets/beantown/thump18s-subwoofer.png";
+            p.image = "assets/beantown/thump18s-subwoofer.webp";
           }
           if (p.id === "jbl-vrx-sub") {
-            p.image = "assets/beantown/jbl-vrx-sub.png";
+            p.image = "assets/beantown/jbl-vrx-sub.webp";
           }
           if (p.id === "sub-ks212c") {
-            p.image = "assets/beantown/qsc-ks212c-sub.png";
+            p.image = "assets/beantown/qsc-ks212c-sub.webp";
           }
           if (p.id === "sub-kw181") {
-            p.image = "assets/beantown/qsc-kw181-sub.png";
+            p.image = "assets/beantown/qsc-kw181-sub.webp";
           }
           if (p.id === "sub-prx618") {
-            p.image = "assets/beantown/jbl-prx618-sub.png";
+            p.image = "assets/beantown/jbl-prx618-sub.webp";
           }
           if (p.id === "qlxd-handheld") {
-            p.image = "assets/beantown/wireless-handheld-mic.png";
+            p.image = "assets/beantown/wireless-handheld-mic.webp";
           }
           if (p.id === "shure-sm58") {
-            p.image = "assets/beantown/wired-handheld-mic.png";
+            p.image = "assets/beantown/wired-handheld-mic.webp";
           }
           if (p.id === "qlxd-lavalier") {
-            p.image = "assets/beantown/lavalier-clip-mic.png";
+            p.image = "assets/beantown/lavalier-clip-mic.webp";
           }
           if (p.id === "countryman-headset") {
-            p.image = "assets/beantown/countryman-headset-mic.png";
+            p.image = "assets/beantown/countryman-headset-mic.webp";
           }
           if (p.id === "ptt-mic") {
-            p.image = "assets/beantown/push-to-talk-mic.png";
+            p.image = "assets/beantown/push-to-talk-mic.webp";
           }
           if (p.id === "iem") {
-            p.image = "assets/beantown/in-ear-monitors.png";
+            p.image = "assets/beantown/in-ear-monitors.webp";
           }
           if (p.id === "mic-single-package") {
-            p.image = "assets/beantown/single-mic-setup.png";
+            p.image = "assets/beantown/single-mic-setup.webp";
           }
           if (p.id === "mic-presentation-package") {
-            p.image = "assets/beantown/presentation-setup.png";
+            p.image = "assets/beantown/presentation-setup.webp";
           }
           if (p.id === "mic-live-package") {
-            p.image = "assets/beantown/live-performance-package-v2.jpg";
+            p.image = "assets/beantown/live-performance-package-v2.webp";
           }
           if (p.id === "mixer-x32") {
-            p.image = "assets/beantown/behringer-x32-mixer.png";
+            p.image = "assets/beantown/behringer-x32-mixer.webp";
           }
           if (p.id === "mixer-x32-compact") {
-            p.image = "assets/beantown/behringer-x32-compact.png";
+            p.image = "assets/beantown/behringer-x32-compact.webp";
           }
           if (p.id === "mixer-sq7") {
-            p.image = "assets/beantown/allen-heath-sq7-mixer.png";
+            p.image = "assets/beantown/allen-heath-sq7-mixer.webp";
           }
           if (p.id === "mixer-touchmix") {
-            p.image = "assets/beantown/qsc-touchmix-16.png";
+            p.image = "assets/beantown/qsc-touchmix-16.webp";
           }
           if (p.id === "mixer-mackie1402") {
-            p.image = "assets/beantown/mackie-1402-vlz3.png";
+            p.image = "assets/beantown/mackie-1402-vlz3.webp";
           }
           if (p.id === "mixer-yamaha-mg10xu") {
-            p.image = "assets/beantown/yamaha-mg10xu.png";
+            p.image = "assets/beantown/yamaha-mg10xu.webp";
           }
           if (p.id === "dj-basic-pkg") {
-            p.image = "assets/beantown/basic-dj-package.png";
+            p.image = "assets/beantown/basic-dj-package.webp";
           }
           if (p.id === "dj-standard-pkg") {
-            p.image = "assets/beantown/standard-dj-package.png";
+            p.image = "assets/beantown/standard-dj-package.webp";
           }
           if (p.id === "dj-pro-pkg") {
-            p.image = "assets/beantown/pro-dj-package.png";
+            p.image = "assets/beantown/pro-dj-package.webp";
           }
           if (p.id === "dj-facade") {
-            p.image = "assets/beantown/scrim-werks-dj-facade.png";
+            p.image = "assets/beantown/scrim-werks-dj-facade.webp";
           }
           if (p.id === "rane-72") {
-            p.image = "assets/beantown/rane-seventy-two-mixer.png";
+            p.image = "assets/beantown/rane-seventy-two-mixer.webp";
           }
           if (p.id === "rane-ttm57sl") {
-            p.image = "assets/beantown/rane-ttm57sl-mixer.png";
+            p.image = "assets/beantown/rane-ttm57sl-mixer.webp";
           }
           if (p.id === "rane-sl4") {
-            p.image = "assets/beantown/rane-sl4-interface.png";
+            p.image = "assets/beantown/rane-sl4-interface.webp";
           }
           if (p.id === "djm-900nxs") {
-            p.image = "assets/beantown/pioneer-djm-900nxs.png";
+            p.image = "assets/beantown/pioneer-djm-900nxs.webp";
           }
           if (p.id === "technics-1200") {
-            p.image = "assets/beantown/technics-sl-1200mk2.png";
+            p.image = "assets/beantown/technics-sl-1200mk2.webp";
           }
           if (p.id === "cdj-3000") {
-            p.image = "assets/beantown/pioneer-cdj-3000.png";
+            p.image = "assets/beantown/pioneer-cdj-3000.webp";
           }
           if (p.id === "cdj-2000nxs2") {
-            p.image = "assets/beantown/pioneer-cdj-2000nxs2.png";
+            p.image = "assets/beantown/pioneer-cdj-2000nxs2.webp";
           }
           if (p.id === "ddj-1000srt") {
-            p.image = "assets/beantown/pioneer-ddj-1000srt.png";
+            p.image = "assets/beantown/pioneer-ddj-1000srt.webp";
           }
           if (p.id === "djm-s9") {
-            p.image = "assets/beantown/pioneer-djm-s9.png";
+            p.image = "assets/beantown/pioneer-djm-s9.webp";
           }
           if (p.id === "video-basic-package") {
-            p.image = "assets/beantown/basic-video-package.jpg";
+            p.image = "assets/beantown/basic-video-package.webp";
           }
           if (p.id === "video-mid-package") {
-            p.image = "assets/beantown/mid-video-package.jpg";
+            p.image = "assets/beantown/mid-video-package.webp";
           }
           if (p.id === "video-large-package") {
-            p.image = "assets/beantown/large-video-package.jpg";
+            p.image = "assets/beantown/large-video-package.webp";
           }
           if (p.id === "tv-75") {
-            p.image = "assets/beantown/samsung-75-tv.jpg";
+            p.image = "assets/beantown/samsung-75-tv.webp";
           }
           if (p.id === "tv-65") {
-            p.image = "assets/beantown/samsung-65-tv.jpg";
+            p.image = "assets/beantown/samsung-65-tv.webp";
           }
           if (p.id === "laser-projector") {
-            p.image = "assets/beantown/hd-projector.jpg";
+            p.image = "assets/beantown/hd-projector.webp";
           }
           if (p.id === "fastfold-screen") {
-            p.image = "assets/beantown/fastfold-screen.jpg";
+            p.image = "assets/beantown/fastfold-screen.webp";
           }
           if (p.id === "video-switcher") {
-            p.image = "assets/beantown/video-switcher.jpg";
+            p.image = "assets/beantown/video-switcher.webp";
           }
           if (p.id === "led-12") {
-            p.image = "assets/beantown/led-wall-12ft-package.jpg";
+            p.image = "assets/beantown/led-wall-12ft-package.webp";
           }
           if (p.id === "led-16") {
-            p.image = "assets/beantown/led-wall-16ft-package.jpg";
+            p.image = "assets/beantown/led-wall-16ft-package.webp";
           }
           if (p.id === "led-custom") {
-            p.image = "assets/beantown/led-wall-custom.jpg";
+            p.image = "assets/beantown/led-wall-custom.webp";
           }
           if (p.id === "led-trailer") {
-            p.image = "assets/beantown/outdoor-led-trailer.jpg";
+            p.image = "assets/beantown/outdoor-led-trailer.webp";
           }
           if (p.id === "stream-basic") {
-            p.image = "assets/beantown/streaming-basic-package.jpg";
+            p.image = "assets/beantown/streaming-basic-package.webp";
           }
           if (p.id === "stream-pro") {
-            p.image = "assets/beantown/streaming-pro-package.jpg";
+            p.image = "assets/beantown/streaming-pro-package.webp";
           }
           if (p.id === "followspot") {
-            p.image = "assets/beantown/followspot.png";
+            p.image = "assets/beantown/followspot.webp";
           }
           if (p.id === "moving-heads") {
-            p.image = "assets/beantown/moving-heads.png";
+            p.image = "assets/beantown/moving-heads.webp";
           }
           if (p.id === "light-bar") {
-            p.image = "assets/beantown/led-light-bar.png";
+            p.image = "assets/beantown/led-light-bar.webp";
           }
           if (p.id === "pinspot-pack") {
-            p.image = "assets/beantown/chauvet-ezpin-pack.png";
+            p.image = "assets/beantown/chauvet-ezpin-pack.webp";
           }
           if (p.id === "uplights-6") {
-            p.image = "assets/beantown/chauvet-freedom-par-h9.png";
+            p.image = "assets/beantown/chauvet-freedom-par-h9.webp";
           }
           if (p.id === "blacklight-fixtures") {
-            p.image = "assets/beantown/blacklight-fixtures.png";
+            p.image = "assets/beantown/blacklight-fixtures.webp";
           }
           if (p.id === "uplighting-package") {
-            p.image = "assets/beantown/basic-uplighting-package.png";
+            p.image = "assets/beantown/basic-uplighting-package.webp";
           }
           if (p.id === "dance-party-lighting") {
-            p.image = "assets/beantown/dance-party-lighting.png";
+            p.image = "assets/beantown/dance-party-lighting.webp";
           }
           if (p.id === "wedding-lighting") {
-            p.image = "assets/beantown/wedding-lighting.png";
+            p.image = "assets/beantown/wedding-lighting.webp";
           }
           if (p.id === "stage-lighting") {
-            p.image = "assets/beantown/stage-lighting.png";
+            p.image = "assets/beantown/stage-lighting.webp";
           }
           if (p.id === "outdoor-lighting") {
-            p.image = "assets/beantown/outdoor-lighting.png";
+            p.image = "assets/beantown/outdoor-lighting.webp";
           }
           if (p.id === "cold-spark-2") {
-            p.image = "assets/beantown/cold-spark-basic-package.png";
+            p.image = "assets/beantown/cold-spark-basic-package.webp";
           }
           if (p.id === "cold-spark-4") {
-            p.image = "assets/beantown/cold-spark-premium-package.png";
+            p.image = "assets/beantown/cold-spark-premium-package.webp";
           }
           if (p.id === "cold-spark-ultimate") {
-            p.image = "assets/beantown/cold-spark-ultimate-package.png";
+            p.image = "assets/beantown/cold-spark-ultimate-package.webp";
           }
           if (p.id === "dry-ice-cloud") {
-            p.image = "assets/beantown/dry-ice-cloud.png";
+            p.image = "assets/beantown/dry-ice-cloud.webp";
           }
           if (p.id === "photo-ipad-mirror") {
-            p.image = "assets/beantown/photo-ipad-mirror.png";
+            p.image = "assets/beantown/photo-ipad-mirror.webp";
           }
           if (p.id === "photo-magic-mirror") {
-            p.image = "assets/beantown/photo-magic-mirror.png";
+            p.image = "assets/beantown/photo-magic-mirror.webp";
           }
           if (p.id === "photo-frame") {
-            p.image = "assets/beantown/photo-frame.png";
+            p.image = "assets/beantown/photo-frame.webp";
           }
           if (p.id === "photo-360") {
-            p.image = "assets/beantown/photo-360.png";
+            p.image = "assets/beantown/photo-360.webp";
           }
           if (p.id.startsWith("silent-") || p.category === "Silent Disco") {
-            p.image = "assets/beantown/silent-disco-headphones.png";
+            p.image = "assets/beantown/silent-disco-headphones.webp";
           }
           if (p.id.startsWith("movie-") || p.category === "Outdoor Movies") {
-            p.image = "assets/beantown/inflatable-movie-screen.png";
+            p.image = "assets/beantown/inflatable-movie-screen.webp";
           }
           // Restore prices if previously quote-only (0)
           const sourceMatch = (typeof BEANTOWN_SOURCE_CATALOG !== "undefined" ? BEANTOWN_SOURCE_CATALOG : []).find((s) => s.id === p.id);
@@ -1404,226 +1404,226 @@ function syncSetupCount() {
 }
 function productImage(p) {
   if (p && p.id === "small-audio") {
-    return "assets/beantown/audio-package-small.png";
+    return "assets/beantown/audio-package-small.webp";
   }
   if (p && p.id === "medium-audio") {
-    return "assets/beantown/audio-package-medium.png";
+    return "assets/beantown/audio-package-medium.webp";
   }
   if (p && p.id === "large-audio") {
-    return "assets/beantown/audio-package-large.png";
+    return "assets/beantown/audio-package-large.webp";
   }
   if (p && p.id === "powered-speakers") {
-    return "assets/beantown/line-array-speakers.png";
+    return "assets/beantown/line-array-speakers.webp";
   }
   if (p && p.id === "audio-monitors") {
-    return "assets/beantown/stage-monitor.png";
+    return "assets/beantown/stage-monitor.webp";
   }
   if (p && p.id === "audio-cables-stands") {
-    return "assets/beantown/audio-cables-stands.png";
+    return "assets/beantown/audio-cables-stands.webp";
   }
   if (p && p.id === "sub-thump18") {
-    return "assets/beantown/thump18s-subwoofer.png";
+    return "assets/beantown/thump18s-subwoofer.webp";
   }
   if (p && p.id === "jbl-vrx-sub") {
-    return "assets/beantown/jbl-vrx-sub.png";
+    return "assets/beantown/jbl-vrx-sub.webp";
   }
   if (p && p.id === "sub-ks212c") {
-    return "assets/beantown/qsc-ks212c-sub.png";
+    return "assets/beantown/qsc-ks212c-sub.webp";
   }
   if (p && p.id === "sub-kw181") {
-    return "assets/beantown/qsc-kw181-sub.png";
+    return "assets/beantown/qsc-kw181-sub.webp";
   }
   if (p && p.id === "sub-prx618") {
-    return "assets/beantown/jbl-prx618-sub.png";
+    return "assets/beantown/jbl-prx618-sub.webp";
   }
   if (p && p.id === "qlxd-handheld") {
-    return "assets/beantown/wireless-handheld-mic.png";
+    return "assets/beantown/wireless-handheld-mic.webp";
   }
   if (p && p.id === "shure-sm58") {
-    return "assets/beantown/wired-handheld-mic.png";
+    return "assets/beantown/wired-handheld-mic.webp";
   }
   if (p && p.id === "qlxd-lavalier") {
-    return "assets/beantown/lavalier-clip-mic.png";
+    return "assets/beantown/lavalier-clip-mic.webp";
   }
   if (p && p.id === "countryman-headset") {
-    return "assets/beantown/countryman-headset-mic.png";
+    return "assets/beantown/countryman-headset-mic.webp";
   }
   if (p && p.id === "ptt-mic") {
-    return "assets/beantown/push-to-talk-mic.png";
+    return "assets/beantown/push-to-talk-mic.webp";
   }
   if (p && p.id === "iem") {
-    return "assets/beantown/in-ear-monitors.png";
+    return "assets/beantown/in-ear-monitors.webp";
   }
   if (p && p.id === "mic-single-package") {
-    return "assets/beantown/single-mic-setup.png";
+    return "assets/beantown/single-mic-setup.webp";
   }
   if (p && p.id === "mic-presentation-package") {
-    return "assets/beantown/presentation-setup.png";
+    return "assets/beantown/presentation-setup.webp";
   }
   if (p && p.id === "mic-live-package") {
-    return "assets/beantown/live-performance-package-v2.jpg";
+    return "assets/beantown/live-performance-package-v2.webp";
   }
   if (p && p.id === "mixer-x32") {
-    return "assets/beantown/behringer-x32-mixer.png";
+    return "assets/beantown/behringer-x32-mixer.webp";
   }
   if (p && p.id === "mixer-x32-compact") {
-    return "assets/beantown/behringer-x32-compact.png";
+    return "assets/beantown/behringer-x32-compact.webp";
   }
   if (p && p.id === "mixer-sq7") {
-    return "assets/beantown/allen-heath-sq7-mixer.png";
+    return "assets/beantown/allen-heath-sq7-mixer.webp";
   }
   if (p && p.id === "mixer-touchmix") {
-    return "assets/beantown/qsc-touchmix-16.png";
+    return "assets/beantown/qsc-touchmix-16.webp";
   }
   if (p && p.id === "mixer-mackie1402") {
-    return "assets/beantown/mackie-1402-vlz3.png";
+    return "assets/beantown/mackie-1402-vlz3.webp";
   }
   if (p && p.id === "mixer-yamaha-mg10xu") {
-    return "assets/beantown/yamaha-mg10xu.png";
+    return "assets/beantown/yamaha-mg10xu.webp";
   }
   if (p && p.id === "dj-basic-pkg") {
-    return "assets/beantown/basic-dj-package.png";
+    return "assets/beantown/basic-dj-package.webp";
   }
   if (p && p.id === "dj-standard-pkg") {
-    return "assets/beantown/standard-dj-package.png";
+    return "assets/beantown/standard-dj-package.webp";
   }
   if (p && p.id === "dj-pro-pkg") {
-    return "assets/beantown/pro-dj-package.png";
+    return "assets/beantown/pro-dj-package.webp";
   }
   if (p && p.id === "dj-facade") {
-    return "assets/beantown/scrim-werks-dj-facade.png";
+    return "assets/beantown/scrim-werks-dj-facade.webp";
   }
   if (p && p.id === "rane-72") {
-    return "assets/beantown/rane-seventy-two-mixer.png";
+    return "assets/beantown/rane-seventy-two-mixer.webp";
   }
   if (p && p.id === "rane-ttm57sl") {
-    return "assets/beantown/rane-ttm57sl-mixer.png";
+    return "assets/beantown/rane-ttm57sl-mixer.webp";
   }
   if (p && p.id === "rane-sl4") {
-    return "assets/beantown/rane-sl4-interface.png";
+    return "assets/beantown/rane-sl4-interface.webp";
   }
   if (p && p.id === "djm-900nxs") {
-    return "assets/beantown/pioneer-djm-900nxs.png";
+    return "assets/beantown/pioneer-djm-900nxs.webp";
   }
   if (p && p.id === "technics-1200") {
-    return "assets/beantown/technics-sl-1200mk2.png";
+    return "assets/beantown/technics-sl-1200mk2.webp";
   }
   if (p && p.id === "cdj-3000") {
-    return "assets/beantown/pioneer-cdj-3000.png";
+    return "assets/beantown/pioneer-cdj-3000.webp";
   }
   if (p && p.id === "cdj-2000nxs2") {
-    return "assets/beantown/pioneer-cdj-2000nxs2.png";
+    return "assets/beantown/pioneer-cdj-2000nxs2.webp";
   }
   if (p && p.id === "ddj-1000srt") {
-    return "assets/beantown/pioneer-ddj-1000srt.png";
+    return "assets/beantown/pioneer-ddj-1000srt.webp";
   }
   if (p && p.id === "djm-s9") {
-    return "assets/beantown/pioneer-djm-s9.png";
+    return "assets/beantown/pioneer-djm-s9.webp";
   }
   if (p && p.id === "video-basic-package") {
-    return "assets/beantown/basic-video-package.jpg";
+    return "assets/beantown/basic-video-package.webp";
   }
   if (p && p.id === "video-mid-package") {
-    return "assets/beantown/mid-video-package.jpg";
+    return "assets/beantown/mid-video-package.webp";
   }
   if (p && p.id === "video-large-package") {
-    return "assets/beantown/large-video-package.jpg";
+    return "assets/beantown/large-video-package.webp";
   }
   if (p && p.id === "tv-75") {
-    return "assets/beantown/samsung-75-tv.jpg";
+    return "assets/beantown/samsung-75-tv.webp";
   }
   if (p && p.id === "tv-65") {
-    return "assets/beantown/samsung-65-tv.jpg";
+    return "assets/beantown/samsung-65-tv.webp";
   }
   if (p && p.id === "laser-projector") {
-    return "assets/beantown/hd-projector.jpg";
+    return "assets/beantown/hd-projector.webp";
   }
   if (p && p.id === "fastfold-screen") {
-    return "assets/beantown/fastfold-screen.jpg";
+    return "assets/beantown/fastfold-screen.webp";
   }
   if (p && p.id === "video-switcher") {
-    return "assets/beantown/video-switcher.jpg";
+    return "assets/beantown/video-switcher.webp";
   }
   if (p && p.id === "led-12") {
-    return "assets/beantown/led-wall-12ft-package.jpg";
+    return "assets/beantown/led-wall-12ft-package.webp";
   }
   if (p && p.id === "led-16") {
-    return "assets/beantown/led-wall-16ft-package.jpg";
+    return "assets/beantown/led-wall-16ft-package.webp";
   }
   if (p && p.id === "led-custom") {
-    return "assets/beantown/led-wall-custom.jpg";
+    return "assets/beantown/led-wall-custom.webp";
   }
   if (p && p.id === "led-trailer") {
-    return "assets/beantown/outdoor-led-trailer.jpg";
+    return "assets/beantown/outdoor-led-trailer.webp";
   }
   if (p && p.id === "stream-basic") {
-    return "assets/beantown/streaming-basic-package.jpg";
+    return "assets/beantown/streaming-basic-package.webp";
   }
   if (p && p.id === "stream-pro") {
-    return "assets/beantown/streaming-pro-package.jpg";
+    return "assets/beantown/streaming-pro-package.webp";
   }
   if (p && p.id === "followspot") {
-    return "assets/beantown/followspot.png";
+    return "assets/beantown/followspot.webp";
   }
   if (p && p.id === "moving-heads") {
-    return "assets/beantown/moving-heads.png";
+    return "assets/beantown/moving-heads.webp";
   }
   if (p && p.id === "light-bar") {
-    return "assets/beantown/led-light-bar.png";
+    return "assets/beantown/led-light-bar.webp";
   }
   if (p && p.id === "pinspot-pack") {
-    return "assets/beantown/chauvet-ezpin-pack.png";
+    return "assets/beantown/chauvet-ezpin-pack.webp";
   }
   if (p && p.id === "uplights-6") {
-    return "assets/beantown/chauvet-freedom-par-h9.png";
+    return "assets/beantown/chauvet-freedom-par-h9.webp";
   }
   if (p && p.id === "blacklight-fixtures") {
-    return "assets/beantown/blacklight-fixtures.png";
+    return "assets/beantown/blacklight-fixtures.webp";
   }
   if (p && p.id === "uplighting-package") {
-    return "assets/beantown/basic-uplighting-package.png";
+    return "assets/beantown/basic-uplighting-package.webp";
   }
   if (p && p.id === "dance-party-lighting") {
-    return "assets/beantown/dance-party-lighting.png";
+    return "assets/beantown/dance-party-lighting.webp";
   }
   if (p && p.id === "wedding-lighting") {
-    return "assets/beantown/wedding-lighting.png";
+    return "assets/beantown/wedding-lighting.webp";
   }
   if (p && p.id === "stage-lighting") {
-    return "assets/beantown/stage-lighting.png";
+    return "assets/beantown/stage-lighting.webp";
   }
   if (p && p.id === "outdoor-lighting") {
-    return "assets/beantown/outdoor-lighting.png";
+    return "assets/beantown/outdoor-lighting.webp";
   }
   if (p && p.id === "cold-spark-2") {
-    return "assets/beantown/cold-spark-basic-package.png";
+    return "assets/beantown/cold-spark-basic-package.webp";
   }
   if (p && p.id === "cold-spark-4") {
-    return "assets/beantown/cold-spark-premium-package.png";
+    return "assets/beantown/cold-spark-premium-package.webp";
   }
   if (p && p.id === "cold-spark-ultimate") {
-    return "assets/beantown/cold-spark-ultimate-package.png";
+    return "assets/beantown/cold-spark-ultimate-package.webp";
   }
   if (p && p.id === "dry-ice-cloud") {
-    return "assets/beantown/dry-ice-cloud.png";
+    return "assets/beantown/dry-ice-cloud.webp";
   }
   if (p && p.id === "photo-ipad-mirror") {
-    return "assets/beantown/photo-ipad-mirror.png";
+    return "assets/beantown/photo-ipad-mirror.webp";
   }
   if (p && p.id === "photo-magic-mirror") {
-    return "assets/beantown/photo-magic-mirror.png";
+    return "assets/beantown/photo-magic-mirror.webp";
   }
   if (p && p.id === "photo-frame") {
-    return "assets/beantown/photo-frame.png";
+    return "assets/beantown/photo-frame.webp";
   }
   if (p && p.id === "photo-360") {
-    return "assets/beantown/photo-360.png";
+    return "assets/beantown/photo-360.webp";
   }
   if (p && (p.id.startsWith("silent-") || p.category === "Silent Disco")) {
-    return "assets/beantown/silent-disco-headphones.png";
+    return "assets/beantown/silent-disco-headphones.webp";
   }
   if (p && (p.id.startsWith("movie-") || p.category === "Outdoor Movies")) {
-    return "assets/beantown/inflatable-movie-screen.png";
+    return "assets/beantown/inflatable-movie-screen.webp";
   }
   if (p && p.image) return p.image;
   if (p.category === "Special Effects" && p.id.startsWith("cold-spark")) {
@@ -2166,13 +2166,13 @@ function faqSection() {
 function home() {
   return `<div class="page">
   <section class="hero hero-equipment reveal">
-    <img class="hero-equipment-image hero-equipment-left" src="assets/beantown/hero-stage-rig.png" alt="Beantown Audio Rentals Boston stage PA speaker system and LED lighting rig" fetchpriority="high" decoding="async">
+    <img class="hero-equipment-image hero-equipment-left" src="assets/beantown/hero-stage-rig.webp" alt="Beantown Audio Rentals Boston stage PA speaker system and LED lighting rig" fetchpriority="high" decoding="async">
     <div class="hero-copy">
       <h1 class="hero-headline" id="heroHeadline" aria-label="Your event. Your setup."><span class="hero-title-line" data-type-text="YOUR EVENT." data-accent-start="5">YOUR <span class="hero-title-highlight">EVENT.</span></span><br><span class="hero-title-line" data-type-text="YOUR SETUP." data-accent-start="5">YOUR <span class="hero-title-highlight">SETUP.</span></span></h1>
       <p>Rent speakers, screens, streaming gear, photo booths and complete event systems — then build your exact experience before you request a quote.</p>
       <div class="hero-cta"><button type="button" class="btn btn-dark" data-open-cart>Build your setup</button><a class="btn btn-light" href="#rentals">Explore rentals</a></div>
     </div>
-    <img class="hero-equipment-image hero-equipment-right" src="assets/beantown/hero-movie-rig.png" alt="Boston outdoor inflatable movie screen, laser projector and event sound system rental" fetchpriority="high" decoding="async">
+    <img class="hero-equipment-image hero-equipment-right" src="assets/beantown/hero-movie-rig.webp" alt="Boston outdoor inflatable movie screen, laser projector and event sound system rental" fetchpriority="high" decoding="async">
   </section>
   <section class="experience-categories" aria-labelledby="experience-categories-title">
     <h2 id="experience-categories-title">Start with the experience</h2>
@@ -2181,28 +2181,28 @@ function home() {
       <div class="experience-category-grid" id="experience-category-track" role="region" aria-label="Rental categories" tabindex="0">
       <article class="experience-category-card">
         <h3><a href="/audio" data-spa-href="#rentals?cat=Audio%20%26%20Sound">Audio &amp; sound</a></h3>
-        <img src="assets/beantown/experience-audio.png" alt="Audio equipment, powered PA speakers, microphones and DJ gear rentals in Boston MA" loading="lazy" decoding="async">
+        <img src="assets/beantown/experience-audio.webp" alt="Audio equipment, powered PA speakers, microphones and DJ gear rentals in Boston MA" loading="lazy" decoding="async">
         <nav class="experience-category-links" aria-label="Audio and sound rentals">
           <a href="/services/speaker-rentals" data-spa-href="#rentals?cat=Audio%20%26%20Speakers">Speakers &amp; PA</a><a href="/services/subwoofer-rentals" data-spa-href="#rentals?cat=Subwoofers">Subwoofers</a><a href="/microphone-rentals" data-spa-href="#rentals?cat=Microphones">Microphones</a><a href="/services/audio-mixers" data-spa-href="#rentals?cat=Audio%20Mixers">Audio Mixers</a><a href="/services/dj-equipment-rentals" data-spa-href="#rentals?cat=DJ%20Equipment">DJ Equipment</a>
         </nav>
       </article>
       <article class="experience-category-card">
         <h3><a href="/video" data-spa-href="#rentals?cat=Video%20%26%20Visuals">Video &amp; Visuals</a></h3>
-        <img src="assets/beantown/experience-video.png" alt="HD laser projectors, 4K TV displays, LED video walls and live streaming rentals in Massachusetts" loading="lazy" decoding="async">
+        <img src="assets/beantown/experience-video.webp" alt="HD laser projectors, 4K TV displays, LED video walls and live streaming rentals in Massachusetts" loading="lazy" decoding="async">
         <nav class="experience-category-links" aria-label="Video and visual rentals">
           <a href="/services/projector-rentals" data-spa-href="#rentals?cat=Video%20%26%20Displays">Displays &amp; Projectors</a><a href="/services/indoorledwall" data-spa-href="#rentals?cat=LED%20Video%20Walls">LED Video Walls</a><a href="/services/live-streaming" data-spa-href="#rentals?cat=Live%20Streaming">Live Streaming</a>
         </nav>
       </article>
       <article class="experience-category-card">
         <h3><a href="/services/event-lighting" data-spa-href="#rentals?cat=Lighting%20%26%20FX">Lighting &amp; FX</a></h3>
-        <img src="assets/beantown/experience-lighting.png" alt="Wireless event uplighting, stage lights, cold sparkler machines and dry ice fog rentals" loading="lazy" decoding="async">
+        <img src="assets/beantown/experience-lighting.webp" alt="Wireless event uplighting, stage lights, cold sparkler machines and dry ice fog rentals" loading="lazy" decoding="async">
         <nav class="experience-category-links" aria-label="Lighting and effects rentals">
           <a href="/services/event-lighting" data-spa-href="#rentals?cat=Event%20Lighting">Event Lighting</a><a href="/services/cold-sparklers" data-spa-href="#rentals?cat=Special%20Effects">Special Effects</a>
         </nav>
       </article>
       <article class="experience-category-card experience-category-movie">
         <h3><a href="/services" data-spa-href="#rentals?cat=Event%20Experiences">Event Experiences</a></h3>
-        <img src="assets/beantown/experience-movie.png" alt="Photo booths, silent disco headphones and inflatable outdoor movie screen rentals in Boston" loading="lazy" decoding="async">
+        <img src="assets/beantown/experience-movie.webp" alt="Photo booths, silent disco headphones and inflatable outdoor movie screen rentals in Boston" loading="lazy" decoding="async">
         <nav class="experience-category-links" aria-label="Event experience rentals">
           <a href="/services/photo-booth" data-spa-href="#rentals?cat=Photo%20Booths">Photo Booths</a><a href="/services/silent-disco" data-spa-href="#rentals?cat=Silent%20Disco">Silent Disco</a><a href="/services/outdoor-movies" data-spa-href="#rentals?cat=Outdoor%20Movies">Outdoor Movies</a>
         </nav>
@@ -2227,8 +2227,8 @@ function home() {
           </clipPath>
         </defs>
       </svg>
-      <div class="ebf-photo"><img src="assets/beantown/event-bundles-stage.jpg" alt="Boston live event audio, stage lighting and LED screen production bundle" loading="lazy" decoding="async"></div>
-      <img class="ebf-speaker" src="assets/beantown/event-bundles-speaker.png" alt="Commercial powered PA speaker system for Boston event audio bundles" loading="lazy" decoding="async">
+      <div class="ebf-photo"><img src="assets/beantown/event-bundles-stage.webp" alt="Boston live event audio, stage lighting and LED screen production bundle" loading="lazy" decoding="async"></div>
+      <img class="ebf-speaker" src="assets/beantown/event-bundles-speaker.webp" alt="Commercial powered PA speaker system for Boston event audio bundles" loading="lazy" decoding="async">
       <ul class="ebf-icons">
         <li><span class="ebf-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></span>Audio</li>
         <li><span class="ebf-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></span>Video</li>
@@ -2240,12 +2240,12 @@ function home() {
   <section class="why-beantown" aria-labelledby="why-beantown-title">
     <h2 id="why-beantown-title">Why Beantown?</h2>
     <div class="why-beantown-grid">
-      <article class="why-beantown-item"><img src="assets/beantown/why-speakers.png" alt="Powered PA speaker and subwoofer rentals in Boston Massachusetts" loading="lazy" decoding="async"><h3>Sound That Sets the Mood</h3><p>Speakers and audio equipment for speeches, celebrations and everything in between.</p></article>
-      <article class="why-beantown-item"><img src="assets/beantown/why-lighting.png" alt="Wireless event uplighting and cold sparkler machine rentals" loading="lazy" decoding="async"><h3>Light Up the Moment</h3><p>Event lighting to set the tone, highlight the action and bring your space to life.</p></article>
-      <article class="why-beantown-item"><img src="assets/beantown/why-screen.png" alt="Indoor LED video screens and HD laser projector rentals" loading="lazy" decoding="async"><h3>Go Big on Screen</h3><p>LED screens for presentations, event visuals and moments everyone should see.</p></article>
-      <article class="why-beantown-item"><img src="assets/beantown/why-microphone.png" alt="Wireless handheld, lavalier and push-to-talk conference microphone rentals" loading="lazy" decoding="async"><h3>Every Voice. Every Beat.</h3><p>Microphones and headphones for hosts, performers and immersive listening.</p></article>
-      <article class="why-beantown-item"><img src="assets/beantown/why-movie.png" alt="Inflatable outdoor movie screen rental Boston" loading="lazy" decoding="async"><h3>Movie Nights, Reimagined</h3><p>Inflatable screens for outdoor films, watch parties and larger-than-life viewing.</p></article>
-      <article class="why-beantown-item"><img src="assets/beantown/why-dj.png" alt="Pioneer CDJ-3000, Technics 1200 turntables and DJ board rentals" loading="lazy" decoding="async"><h3>Bring the Party</h3><p>DJ setups and rental gear to put music at the heart of your celebration.</p></article>
+      <article class="why-beantown-item"><img src="assets/beantown/why-speakers.webp" alt="Powered PA speaker and subwoofer rentals in Boston Massachusetts" loading="lazy" decoding="async"><h3>Sound That Sets the Mood</h3><p>Speakers and audio equipment for speeches, celebrations and everything in between.</p></article>
+      <article class="why-beantown-item"><img src="assets/beantown/why-lighting.webp" alt="Wireless event uplighting and cold sparkler machine rentals" loading="lazy" decoding="async"><h3>Light Up the Moment</h3><p>Event lighting to set the tone, highlight the action and bring your space to life.</p></article>
+      <article class="why-beantown-item"><img src="assets/beantown/why-screen.webp" alt="Indoor LED video screens and HD laser projector rentals" loading="lazy" decoding="async"><h3>Go Big on Screen</h3><p>LED screens for presentations, event visuals and moments everyone should see.</p></article>
+      <article class="why-beantown-item"><img src="assets/beantown/why-microphone.webp" alt="Wireless handheld, lavalier and push-to-talk conference microphone rentals" loading="lazy" decoding="async"><h3>Every Voice. Every Beat.</h3><p>Microphones and headphones for hosts, performers and immersive listening.</p></article>
+      <article class="why-beantown-item"><img src="assets/beantown/why-movie.webp" alt="Inflatable outdoor movie screen rental Boston" loading="lazy" decoding="async"><h3>Movie Nights, Reimagined</h3><p>Inflatable screens for outdoor films, watch parties and larger-than-life viewing.</p></article>
+      <article class="why-beantown-item"><img src="assets/beantown/why-dj.webp" alt="Pioneer CDJ-3000, Technics 1200 turntables and DJ board rentals" loading="lazy" decoding="async"><h3>Bring the Party</h3><p>DJ setups and rental gear to put music at the heart of your celebration.</p></article>
     </div>
   </section>
   ${faqSection()}
@@ -6493,7 +6493,7 @@ function renderCmsDashboard() {
     <aside class="cms-sidebar">
       <a href="#admin" class="cms-sidebar-brand" data-cms-tab="overview">
         <div class="cms-brand-avatar-box">
-          <img src="assets/beantown/beantown-logo.png" alt="Beantown AV">
+          <img src="assets/beantown/beantown-logo.webp" alt="Beantown AV">
         </div>
         <div>
           <strong>BEANTOWN AV</strong>

@@ -15240,6 +15240,43 @@ body::before { display: none !important; }
   font-weight: 700;
   color: #9b6a00;
 }
+.seo-price-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0;
+  border-radius: 16px;
+  border: 1px solid rgba(17, 18, 22, 0.08);
+  background: #fff;
+}
+.seo-price-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+  min-width: 560px;
+}
+.seo-price-table th,
+.seo-price-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid rgba(17, 18, 22, 0.07);
+}
+.seo-price-table th {
+  background: #faf7ef;
+  font-weight: 700;
+  color: #111216;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.seo-price-table tr:last-child td {
+  border-bottom: none;
+}
+.seo-price-table td a {
+  color: #111216;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 @media (max-width: 768px) {
   .seo-main {
     padding: 22px 14px 96px;

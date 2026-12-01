@@ -10,7 +10,7 @@ const vm = require("vm");
 
 const ROOT = path.resolve(__dirname, "..");
 const PUBLIC_DIR = path.join(ROOT, "public");
-const CSS_VERSION = "20261124-seo-push";
+const CSS_VERSION = "20261201-cwv-webp-seo";
 const DOMAIN = "https://www.beantownaudiorentals.com";
 const WEB3FORMS_KEY = "f285afef-347a-4087-998d-98a4309ad914";
 const OG_IMAGE = `${DOMAIN}/assets/beantown/69667bc6a8aed9344088bb03_Screenshot-2025-01-16-at-1-24-21-PM-p-1600.png`;
@@ -111,6 +111,9 @@ const SERVICE_PAGES = [
       "Audio equipment rentals, PA system rentals & sound equipment rental in Boston ($65–$199+): speaker packages, subs & wireless mics delivered across MA & RI.",
     altNames: [
       "Audio Rentals Boston, MA",
+      "Audio Rentals Near Me",
+      "Audio Rental Equipment Near Me",
+      "Audio and Visual Equipment Rental",
       "Audio Equipment Rentals",
       "Audio Equipment Rental",
       "Audio System Rental",
@@ -126,7 +129,7 @@ const SERVICE_PAGES = [
       "Rent AV Equipment Near Me",
     ],
     h1: "Audio Equipment & Sound System Rentals for Events in Boston",
-    lead: "Turnkey Boston audio rentals, audio equipment rentals, PA system rentals, outdoor audio Boston packages, and sound system rentals for events combining powered PA speakers, Shure wireless microphones, mixers, and cabling—engineered for weddings, corporate summits, parties, and outdoor venues across MA & RI.",
+    lead: "Turnkey Boston audio rentals, audio rentals near me, audio equipment rentals, PA system rentals, outdoor audio Boston packages, and sound system rentals for events combining powered PA speakers, Shure wireless microphones, mixers, and cabling—engineered for weddings, corporate summits, parties, and outdoor venues across MA & RI.",
     heroBullets: [
       "Small (up to 50), Medium (50–150) & Large (150+) complete event sound systems",
       "Shop-tested PA gear with stands, Bluetooth/AUX input & redundant XLR cables",
@@ -135,7 +138,7 @@ const SERVICE_PAGES = [
     productIds: ["small-audio", "medium-audio", "large-audio", "powered-speakers", "audio-monitors", "audio-cables-stands", "sub-kw181", "qlxd-handheld"],
     guideHeading: "Turnkey Audio Equipment Rentals, PA System Rentals & Sound System Services in MA",
     guideHtmlParagraphs: [
-      `Searching for <strong>audio equipment rentals</strong>, <strong>audio equipment rental near me</strong>, a <strong>sound system rental near me</strong>, a <strong>sound equipment rental</strong>, <strong>PA system rentals</strong>, or an <strong>audio system rental</strong> in Greater Boston shouldn't mean piecing together unfamiliar cables and amplifiers. As a full-service <strong>audio-visual equipment rental</strong> provider offering turnkey <strong>sound system services in MA</strong> and high-output <strong>outdoor audio in Boston</strong>, our tiered <a href="/services/speaker-rentals">PA speaker &amp; audio packages</a> ($199–$880+) arrive pre-configured: Small Audio handles up to 50 guests, Medium Audio covers 50–150 guests across hotel ballrooms and tented receptions, and Large Audio adds concert line arrays and subs for 150–500+ attendees.`,
+      `Searching for <strong>audio rentals near me</strong>, <strong>audio rental equipment near me</strong>, <strong>audio equipment rentals</strong>, a <strong>sound system rental near me</strong>, a <strong>sound equipment rental</strong>, <strong>PA system rentals</strong>, or an <strong>audio system rental</strong> in Greater Boston shouldn't mean piecing together unfamiliar cables and amplifiers. As a full-service <strong>audio and visual equipment rental</strong> and <strong>audio-visual equipment rental</strong> provider offering turnkey <strong>sound system services in MA</strong> and high-output <strong>outdoor audio in Boston</strong>, our tiered <a href="/services/speaker-rentals">PA speaker &amp; audio packages</a> ($199–$880+) arrive pre-configured: Small Audio handles up to 50 guests, Medium Audio covers 50–150 guests across hotel ballrooms and tented receptions, and Large Audio adds concert line arrays and subs for 150–500+ attendees.`,
       `Every <strong>sound equipment rental</strong> and <strong>audio equipment rental</strong> is bench-tested prior to dispatch and customizes cleanly with <a href="/microphone-rentals">Shure QLX-D wireless, Countryman &amp; delegate conference mics</a>, <a href="/services/audio-mixers">Behringer X32 / Allen &amp; Heath SQ-7 consoles</a>, stage monitors, <a href="/services/subwoofer-rentals">18-inch cardioid subwoofers</a>, <a href="/services/wedding-av-rentals">renting sound equipment for a wedding</a>, <a href="/services/corporate-events">corporate meetings AV support</a>, or full <a href="/services/rhode-island-av-rentals">Rhode Island audio delivery</a>.`,
       `Looking to <strong>rent audio equipment near me</strong> or <strong>rent AV equipment near me</strong> on a tight schedule? Choose fast self-pickup for compact speaker &amp; mic kits or schedule our Boston crew for early load-in, taped cabling, room tuning, soundcheck, and post-event pickup across Greater Boston and Massachusetts.`,
     ],
@@ -925,6 +928,190 @@ const SERVICE_PAGES = [
       },
     ],
   },
+  {
+    slug: "av-rental-pricing",
+    urlPath: "/services/av-rental-pricing",
+    navLabel: "AV Rental Pricing",
+    categoryLabel: "Transparent 2026–2027 Boston AV Rates",
+    hashCategory: "Audio & Speakers",
+    title: "Boston AV, Speaker & Equipment Rental Prices | Beantown",
+    description:
+      "Transparent Boston AV rental prices ($20–$2,600+): powered speakers ($65), PA systems ($199+), wireless mics ($65), DJ gear, projectors ($175), LED walls & FX.",
+    altNames: [
+      "Boston AV Rental Pricing",
+      "Speaker Rental Cost Boston",
+      "PA System Rental Prices Massachusetts",
+      "Wedding Sound System Rental Cost",
+      "LED Video Wall Rental Cost Boston",
+      "Audio and Visual Equipment Rental Prices",
+    ],
+    h1: "Boston AV, Speaker & Event Equipment Rental Pricing Guide",
+    lead: "No mystery hotel markups or hidden broker fees. Compare transparent published starting daily rates across every commercial audio, microphone, DJ, projector, 4K TV, LED video wall, lighting, and special FX package in Boston, MA & Rhode Island.",
+    heroBullets: [
+      "Individual speakers ($65), wired mics ($20), delegate PTT mics ($35) & Shure wireless ($65)",
+      "Turnkey PA sound packages ($199–$880+), DJ setups ($299+) & projectors ($175+)",
+      "Save with Boston self-pickup or add white-glove delivery, soundcheck & on-site techs",
+    ],
+    productIds: [
+      "powered-speakers",
+      "small-audio",
+      "medium-audio",
+      "large-audio",
+      "qlxd-handheld",
+      "ptt-mic",
+      "mixer-x32",
+      "dj-standard-pkg",
+      "laser-projector",
+      "tv-75",
+      "led-12",
+      "movie-16",
+      "cold-spark-2",
+      "dry-ice-cloud",
+    ],
+    guideHeading: "2026–2027 Boston Audio & Visual Equipment Rental Cost Breakdown",
+    guideHtmlParagraphs: [
+      `When comparing <strong>audio and visual equipment rental</strong> quotes in Boston, hotels and national brokers frequently hide rates behind opaque proposals. Below is our transparent published starting price guide so corporate planners, couples, schools, and DIY hosts can budget accurately before opening the <a href="/#quote">interactive Quote Builder</a>.`,
+      `<div class="seo-price-table-wrap"><table class="seo-price-table"><thead><tr><th>Equipment Category</th><th>Published Starting Rates</th><th>Best For</th></tr></thead><tbody><tr><td><a href="/services/speaker-rentals">Powered PA Speakers &amp; Monitors</a></td><td>$55 – $65 / unit</td><td>Speeches, cocktail hours, backyard parties</td></tr><tr><td><a href="/audio">Complete PA Sound System Packages</a></td><td>$199 (Small) · $349 (Med) · $880 (Large)</td><td>30 to 500+ guests (weddings, galas, concerts)</td></tr><tr><td><a href="/microphone-rentals">Wireless, Countryman &amp; Delegate Mics</a></td><td>$20 (SM58) · $35 (PTT) · $50–$65 (Wireless)</td><td>Ceremonies, conference panels, boardrooms</td></tr><tr><td><a href="/services/audio-mixers">Digital &amp; Analog Audio Mixers</a></td><td>$40 – $295 (Behringer X32 $150 · SQ-7 $295)</td><td>Live bands, multi-mic conferences, FOH control</td></tr><tr><td><a href="/services/dj-equipment-rentals">DJ Controllers, CDJ-3000 &amp; Packages</a></td><td>$50 – $125/unit · $299–$699+ bundles</td><td>Weddings, club riders, campus formals</td></tr><tr><td><a href="/services/projector-rentals">Laser Projectors &amp; 4K Rolling TVs</a></td><td>$150–$175 (Projector/Screen) · $250–$350 (65&Prime;–75&Prime; TV)</td><td>Keynotes, BCEC booths, breakouts, slideshows</td></tr><tr><td><a href="/services/indoorledwall">Indoor LED Walls &amp; Mobile LED Trailers</a></td><td>$1,150+ (12&prime;&times;7&prime;) · $1,450+ (16&prime;&times;9&prime;) · $2,600+ (Trailer)</td><td>Bright ballrooms, outdoor festivals, watch parties</td></tr><tr><td><a href="/services/outdoor-movies">Inflatable Outdoor Movie Screens</a></td><td>$549 (12ft) · $749 (16ft) · $899 (26ft) · $1,899 (40ft)</td><td>Backyard cinema, PTO fundraisers, town nights</td></tr><tr><td><a href="/services/event-lighting">Wireless Uplighting, Cold Sparks &amp; Dry Ice</a></td><td>$150/6 Uplights · $295+ Dry Ice · $350+ Cold Sparks</td><td>Wedding grand entrances, first dances, galas</td></tr><tr><td><a href="/services/photo-booth">Photo Booths &amp; Silent Disco Packs</a></td><td>$500–$2,500 (Silent Disco) · $799–$1,699+ (Booths)</td><td>Late-night after-parties, corporate socials</td></tr></tbody></table></div>`,
+      `Three flexible fulfillment tiers keep your budget under control: <strong>Self-Pickup</strong> (lowest cost for compact speakers, mics, mixers, and silent disco), <strong>White-Glove Delivery &amp; Setup</strong> (load-in, neat taped cabling, room EQ, soundcheck, and teardown across <a href="/services/massachusetts-av-rentals">Massachusetts</a> &amp; <a href="/services/rhode-island-av-rentals">Rhode Island</a>), or <strong>Full On-Site Technician Support</strong> for live mixing, mic cues, and video switching.`,
+    ],
+    related: ["audio", "speaker-rentals", "wedding-av-rentals", "corporate-events", "cambridge-somerville-av-rentals", "massachusetts-av-rentals"],
+    faqs: [
+      {
+        q: "How much does it cost to rent speakers and a PA sound system in Boston?",
+        a: "Individual powered PA speakers start at $65/day. Complete turnkey PA systems with stands, cabling, mixer, and wireless microphone start at $199 (Small Audio Package for up to 50 guests), $349 (Medium Audio Package for 50–150 guests), and $880 (Large Line Array System for 150–500+ guests).",
+      },
+      {
+        q: "How much does it cost to rent sound equipment for a wedding in Massachusetts?",
+        a: "DIY ceremony and cocktail hour kits start at $199–$264 (Small Audio Package + Shure QLX-D wireless lavalier mic). Full reception PA systems with 4 speakers and subwoofer start at $349–$499+, and optional wireless uplighting ($150/6), dry ice cloud fog ($295+), and cold sparklers ($350+) bundle cleanly into one delivery.",
+      },
+      {
+        q: "Is self-pickup cheaper than full delivery and technician setup?",
+        a: "Yes. Self-pickup eliminates delivery and labor fees for compact rentals like single speakers, Small Audio Packages, microphone kits, audio mixers, and silent disco packs. For hotel ballrooms, LED walls, outdoor movie screens, and corporate conferences, our delivery and on-site tech options include load-in, taped cabling, soundcheck, and strike.",
+      },
+      {
+        q: "Are stands, power cords, and XLR/HDMI cables included in the listed prices?",
+        a: "Yes. Every speaker, microphone, projector, TV, and audio package includes the required tripod or rolling stands, power cords, and balanced XLR/HDMI interconnect cables with zero surprise cable fees.",
+      },
+    ],
+  },
+  {
+    slug: "cambridge-somerville-av-rentals",
+    urlPath: "/services/cambridge-somerville-av-rentals",
+    navLabel: "Cambridge & Somerville AV",
+    categoryLabel: "Cambridge · Kendall Sq · Harvard · Somerville",
+    hashCategory: "Audio & Speakers",
+    title: "AV, Speaker & Mic Rental Cambridge & Somerville | Beantown",
+    description:
+      "Fast audio visual, speaker, wireless & delegate mic, projector, 4K TV & live streaming rentals in Cambridge (Harvard, MIT, Kendall Sq) & Somerville, MA ($65+).",
+    altNames: [
+      "Audio Equipment Rental Cambridge MA",
+      "Speaker Rental Cambridge MA",
+      "AV Rental Somerville MA",
+      "Kendall Square Corporate AV Support",
+      "MIT Harvard Event Audio Rental",
+    ],
+    h1: "Audio Visual, Speaker & Microphone Rentals in Cambridge & Somerville, MA",
+    lead: "Dependable commercial AV rentals for Harvard Square symposia, MIT & Kendall Square biotech town halls, Tufts campus events, and Somerville weddings & block parties—delivered, frequency-coordinated, and Net-30 invoice ready.",
+    heroBullets: [
+      "Same-week delivery across Kendall Square, Harvard Square, Central Square & Assembly Row",
+      "RF-coordinated Shure QLX-D wireless & PTT delegate mics ($35–$65) built for dense Cambridge airwaves",
+      "University & corporate PO / Net-30 billing, COI certificates & dedicated hybrid streaming engineers",
+    ],
+    productIds: [
+      "small-audio",
+      "medium-audio",
+      "mic-presentation-package",
+      "ptt-mic",
+      "qlxd-lavalier",
+      "laser-projector",
+      "fastfold-screen",
+      "tv-75",
+      "stream-basic",
+      "stream-pro",
+      "uplights-6",
+      "silent-100",
+    ],
+    guideHeading: "Local AV Delivery & RF Coordination for Cambridge Universities, Labs & Venues",
+    guideHtmlParagraphs: [
+      `Running an investor briefing in Kendall Square, a guest lecture near Harvard or MIT, a startup demo day in Central Square, or a reception in Somerville's Davis Square or Assembly Row requires gear that fits tight urban loading docks and cuts cleanly through congested wireless spectrum. Our Boston-area crew delivers bench-tested <a href="/audio">PA sound systems</a> ($199+), <a href="/microphone-rentals">Shure QLX-D digital wireless &amp; push-to-talk delegate microphones</a> ($35–$65), <a href="/services/projector-rentals">5,000+ lumen laser projectors</a>, <a href="/services/tv-rentals">65&Prime; &amp; 75&Prime; 4K rolling monitors</a>, and <a href="/services/live-streaming">4K Zoom/Teams hybrid live streaming kits</a> ($621+).`,
+      `Need institutional vendor compliance? We provide Certificates of Insurance (COI) for Cambridge and Somerville hotels, campus auditoriums, and lab spaces, and accept corporate cards, ACH, and approved university/corporate Net-30 purchase orders. Pair your campus or corporate setup with <a href="/services/corporate-events">dedicated on-site FOH engineers</a>, <a href="/services/av-rental-pricing">transparent published daily rates</a>, or <a href="/services/silent-disco">curfew-friendly silent disco headphones</a> for late-night Somerville socials.`,
+    ],
+    related: ["corporate-events", "microphone-rentals", "live-streaming", "projector-rentals", "av-rental-pricing", "massachusetts-av-rentals"],
+    faqs: [
+      {
+        q: "Do you deliver and set up AV equipment at Harvard, MIT, Kendall Square, and Tufts venues?",
+        a: "Yes. We routinely deliver, set up, run RF frequency scans, soundcheck, and strike AV systems across Harvard Square, MIT/Kendall Square, Central Square, Porter Square, Davis Square, Assembly Row, and Tufts University.",
+      },
+      {
+        q: "Do you accept university purchase orders (POs) and Net-30 corporate invoicing?",
+        a: "Yes. Verified universities, biotech firms, non-profits, and corporate partners in Cambridge, Somerville, and Greater Boston can pay via corporate card, ACH, check, or approved Net-30 invoicing, with venue COIs provided on request.",
+      },
+      {
+        q: "Which microphones work best in Kendall Square and downtown Cambridge buildings?",
+        a: "Because Kendall Square and university campuses have heavy Wi-Fi and RF congestion, we deploy AES-256 encrypted Shure QLX-D digital wireless lavaliers/handhelds ($65) and wired Push-to-Talk (PTT) conference delegate gooseneck microphones ($35) for zero dropouts.",
+      },
+    ],
+  },
+  {
+    slug: "massachusetts-av-rentals",
+    urlPath: "/services/massachusetts-av-rentals",
+    navLabel: "Massachusetts AV",
+    categoryLabel: "Boston · Worcester · Cape Cod · North & South Shore",
+    hashCategory: "Audio & Speakers",
+    title: "Massachusetts Audio, Speaker & Event AV Rental | Beantown",
+    description:
+      "Statewide Massachusetts audio and visual equipment rental ($65+): sound system services in MA, audio rentals near me, speakers, mics, LED walls & movie screens.",
+    altNames: [
+      "Massachusetts Audio Equipment Rental",
+      "Audio Rentals Near Me",
+      "Audio Rental Equipment Near Me",
+      "Audio and Visual Equipment Rental Massachusetts",
+      "Sound System Services in MA",
+      "Sound Equipment in MA",
+      "Speaker Rental Worcester & Cape Cod MA",
+    ],
+    h1: "Massachusetts Audio, Speaker & Event AV Equipment Rentals",
+    lead: "Statewide audio and visual equipment rental and sound system services in MA—delivering commercial PA speakers ($65+), wireless & delegate mics, DJ gear, laser projectors, LED video walls, and inflatable movie screens across Boston, MetroWest, Worcester, North & South Shore, and Cape Cod.",
+    heroBullets: [
+      "Serving Greater Boston, Waltham, Newton, Quincy, Salem, Worcester, Plymouth & Cape Cod",
+      "Turnkey sound equipment in MA ($199–$880+) with delivery, setup & on-site engineers",
+      "Transparent daily pricing with online itemized quoting & fast phone/text dispatch",
+    ],
+    productIds: [
+      "small-audio",
+      "medium-audio",
+      "large-audio",
+      "powered-speakers",
+      "qlxd-handheld",
+      "ptt-mic",
+      "mixer-x32",
+      "laser-projector",
+      "led-12",
+      "led-trailer",
+      "movie-26",
+      "cold-spark-2",
+    ],
+    guideHeading: "Reliable Audio & Visual Equipment Rental Across Every Region of Massachusetts",
+    guideHtmlParagraphs: [
+      `When planners, schools, towns, and families search for <strong>audio rentals near me</strong>, <strong>audio rental equipment near me</strong>, or dependable <strong>sound system services in MA</strong> outside downtown Boston, they often get stuck with high mileage markups or unreliable consumer gear. Beantown Audio Rentals dispatches commercial QSC, JBL, Shure, Pioneer DJ, Chauvet, and NovaStar hardware cleanly across every Massachusetts corridor—from I-95/Route 128 tech offices in Waltham, Burlington, and Newton to <a href="/services/cambridge-somerville-av-rentals">Cambridge &amp; Somerville</a>, Worcester auditoriums, North Shore coastal estates, South Shore tents, and Cape Cod weddings.`,
+      `Whether you need statewide <strong>sound equipment in MA</strong> for a municipal concert, <a href="/services/wedding-av-rentals">wedding ceremony and reception audio with cold sparklers and dry ice cloud fog</a>, <a href="/services/corporate-events">corporate conference room sound systems in MA</a>, <a href="/services/outdoor-movies">12ft–40ft inflatable outdoor movie screens with projector and speakers</a>, or daylight-bright <a href="/services/ledtrailers">mobile outdoor LED screen trailers</a>, review our <a href="/services/av-rental-pricing">published Boston &amp; MA AV pricing guide</a> or build your itemized quote online in two minutes.`,
+    ],
+    related: ["av-rental-pricing", "audio", "speaker-rentals", "cambridge-somerville-av-rentals", "rhode-island-av-rentals", "wedding-av-rentals", "corporate-events"],
+    faqs: [
+      {
+        q: "Which Massachusetts cities and regions do you deliver audio and visual equipment to?",
+        a: "We deliver across all of Massachusetts: Boston, Cambridge, Somerville, Brookline, Newton, Waltham, Burlington, Quincy, Braintree, Weymouth, Salem, Beverly, Newburyport, Lowell, Framingham, Natick, Worcester, Plymouth, Falmouth, Hyannis, Chatham, and Cape Cod, plus Rhode Island and Southern New Hampshire.",
+      },
+      {
+        q: "Do you provide complete sound system services in MA for outdoor tents, parks, and town events?",
+        a: "Yes. We size weather-appropriate PA speakers, subwoofers, line arrays, Shure wireless microphones, digital audio mixers, and optional quiet generators for tented weddings, town movie nights, road races, and outdoor concerts across Massachusetts.",
+      },
+      {
+        q: "How can I check availability and exact delivery pricing for my Massachusetts venue?",
+        a: "Add your equipment to our interactive Quote Builder at /#quote, submit your date and venue city on /contact, or call/text our Boston production desk directly at (978) 601-5473 for a fast written quote.",
+      },
+    ],
+  },
 ];
 
 // Write styles append cleanly (idempotent marker)
@@ -1321,6 +1508,43 @@ ${marker}
   font-weight: 700;
   color: #9b6a00;
 }
+.seo-price-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0;
+  border-radius: 16px;
+  border: 1px solid rgba(17, 18, 22, 0.08);
+  background: #fff;
+}
+.seo-price-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+  min-width: 560px;
+}
+.seo-price-table th,
+.seo-price-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid rgba(17, 18, 22, 0.07);
+}
+.seo-price-table th {
+  background: #faf7ef;
+  font-weight: 700;
+  color: #111216;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.seo-price-table tr:last-child td {
+  border-bottom: none;
+}
+.seo-price-table td a {
+  color: #111216;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 @media (max-width: 768px) {
   .seo-main {
     padding: 22px 14px 96px;
@@ -1413,9 +1637,12 @@ function organizationSchemaNode() {
     areaServed: usAreaServedList(),
     knowsAbout: [
       "Audio-Visual Equipment Rental",
+      "Audio and Visual Equipment Rental",
       "Audio Visual Equipment Rental Service",
       "Rent AV Equipment Near Me",
       "Rent Audio Equipment Near Me",
+      "Audio Rentals Near Me",
+      "Audio Rental Equipment Near Me",
       "Sound System Rental Near Me",
       "Outdoor Audio Boston",
       "AV Companies Near Me",
@@ -1526,7 +1753,7 @@ function commonHeader({ active }) {
   return `      <header class="topbar">
         <div class="nav-wrap">
           <a class="brand" href="/" aria-label="Beantown Audio Rentals home">
-            <img class="brand-logo" src="/assets/beantown/beantown-logo.png" alt="Beantown Audio Rentals" width="1161" height="558" />
+            <img class="brand-logo" src="/assets/beantown/beantown-logo.webp" alt="Beantown Audio Rentals" width="600" height="288" />
           </a>
 
           <nav class="desktop-nav" aria-label="Primary navigation">
@@ -1565,7 +1792,7 @@ function commonFooter() {
         <div class="footer-grid">
           <div>
             <div class="brand footer-brand">
-              <img class="brand-logo" src="/assets/beantown/beantown-logo-white.png" alt="Beantown Audio Rentals" width="1161" height="558" />
+              <img class="brand-logo" src="/assets/beantown/beantown-logo-white.webp" alt="Beantown Audio Rentals" width="600" height="288" />
             </div>
             <p class="muted">
               Premium event technology, delivered without the stress.
@@ -2678,8 +2905,8 @@ function renderHomepage() {
     <script type="application/ld+json">
 ${JSON.stringify(schemaGraph, null, 2)}
     </script>
-    <link rel="preload" as="image" href="assets/beantown/hero-stage-rig.png" />
-    <link rel="preload" as="image" href="assets/beantown/hero-movie-rig.png" />
+    <link rel="preload" as="image" href="assets/beantown/hero-stage-rig.webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="assets/beantown/hero-movie-rig.webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -2691,7 +2918,7 @@ ${JSON.stringify(schemaGraph, null, 2)}
       <header class="topbar">
         <div class="nav-wrap">
           <a class="brand" href="#home" aria-label="Beantown AV home">
-            <img class="brand-logo" src="assets/beantown/beantown-logo.png" alt="Beantown Audio Rentals" width="1161" height="558" />
+            <img class="brand-logo" src="assets/beantown/beantown-logo.webp" alt="Beantown Audio Rentals" width="600" height="288" />
           </a>
 
           <nav class="desktop-nav" aria-label="Primary navigation">
@@ -2717,13 +2944,13 @@ ${JSON.stringify(schemaGraph, null, 2)}
       <main id="app">
         <div class="page">
           <section class="hero hero-equipment reveal">
-            <img class="hero-equipment-image hero-equipment-left" src="assets/beantown/hero-stage-rig.png" alt="Beantown Audio Rentals Boston stage PA speaker system and LED lighting rig" width="760" height="641" fetchpriority="high" decoding="async" />
+            <img class="hero-equipment-image hero-equipment-left" src="assets/beantown/hero-stage-rig.webp" alt="Beantown Audio Rentals Boston stage PA speaker system and LED lighting rig" width="760" height="641" fetchpriority="high" decoding="async" />
             <div class="hero-copy">
               <h1 class="hero-headline" id="heroHeadline" aria-label="Your event. Your setup."><span class="hero-title-line" data-type-text="YOUR EVENT." data-accent-start="5">YOUR <span class="hero-title-highlight">EVENT.</span></span><br /><span class="hero-title-line" data-type-text="YOUR SETUP." data-accent-start="5">YOUR <span class="hero-title-highlight">SETUP.</span></span></h1>
               <p>Rent speakers, screens, streaming gear, photo booths and complete event systems — then build your exact experience before you request a quote.</p>
               <div class="hero-cta"><button type="button" class="btn btn-dark" data-open-cart>Build your setup</button><a class="btn btn-light" href="#rentals">Explore rentals</a></div>
             </div>
-            <img class="hero-equipment-image hero-equipment-right" src="assets/beantown/hero-movie-rig.png" alt="Boston outdoor inflatable movie screen, laser projector and event sound system rental" width="760" height="621" fetchpriority="high" decoding="async" />
+            <img class="hero-equipment-image hero-equipment-right" src="assets/beantown/hero-movie-rig.webp" alt="Boston outdoor inflatable movie screen, laser projector and event sound system rental" width="760" height="621" fetchpriority="high" decoding="async" />
           </section>
           <section class="experience-categories" aria-labelledby="experience-categories-title">
             <h2 id="experience-categories-title">Start with the experience</h2>
@@ -2731,28 +2958,28 @@ ${JSON.stringify(schemaGraph, null, 2)}
               <div class="experience-category-grid" id="experience-category-track" role="region" aria-label="Rental categories" tabindex="0">
                 <article class="experience-category-card">
                   <h3><a href="/audio" data-spa-href="#rentals?cat=Audio%20%26%20Sound">Audio &amp; sound</a></h3>
-                  <img src="assets/beantown/experience-audio.png" alt="Audio equipment, powered PA speakers, microphones and DJ gear rentals in Boston MA" width="783" height="783" loading="lazy" decoding="async" />
+                  <img src="assets/beantown/experience-audio.webp" alt="Audio equipment, powered PA speakers, microphones and DJ gear rentals in Boston MA" width="783" height="783" loading="lazy" decoding="async" />
                   <nav class="experience-category-links" aria-label="Audio and sound rentals">
                     <a href="/services/speaker-rentals" data-spa-href="#rentals?cat=Audio%20%26%20Speakers">Speakers &amp; PA</a><a href="/services/subwoofer-rentals" data-spa-href="#rentals?cat=Subwoofers">Subwoofers</a><a href="/microphone-rentals" data-spa-href="#rentals?cat=Microphones">Microphones</a><a href="/services/audio-mixers" data-spa-href="#rentals?cat=Audio%20Mixers">Audio Mixers</a><a href="/services/dj-equipment-rentals" data-spa-href="#rentals?cat=DJ%20Equipment">DJ Equipment</a>
                   </nav>
                 </article>
                 <article class="experience-category-card">
                   <h3><a href="/video" data-spa-href="#rentals?cat=Video%20%26%20Visuals">Video &amp; Visuals</a></h3>
-                  <img src="assets/beantown/experience-video.png" alt="HD laser projectors, 4K TV displays, LED video walls and live streaming rentals in Massachusetts" width="689" height="581" loading="lazy" decoding="async" />
+                  <img src="assets/beantown/experience-video.webp" alt="HD laser projectors, 4K TV displays, LED video walls and live streaming rentals in Massachusetts" width="689" height="581" loading="lazy" decoding="async" />
                   <nav class="experience-category-links" aria-label="Video and visual rentals">
                     <a href="/services/projector-rentals" data-spa-href="#rentals?cat=Video%20%26%20Displays">Displays &amp; Projectors</a><a href="/services/indoorledwall" data-spa-href="#rentals?cat=LED%20Video%20Walls">LED Video Walls</a><a href="/services/live-streaming" data-spa-href="#rentals?cat=Live%20Streaming">Live Streaming</a>
                   </nav>
                 </article>
                 <article class="experience-category-card">
                   <h3><a href="/services/event-lighting" data-spa-href="#rentals?cat=Lighting%20%26%20FX">Lighting &amp; FX</a></h3>
-                  <img src="assets/beantown/experience-lighting.png" alt="Wireless event uplighting, stage lights, cold sparkler machines and dry ice fog rentals" width="596" height="596" loading="lazy" decoding="async" />
+                  <img src="assets/beantown/experience-lighting.webp" alt="Wireless event uplighting, stage lights, cold sparkler machines and dry ice fog rentals" width="596" height="596" loading="lazy" decoding="async" />
                   <nav class="experience-category-links" aria-label="Lighting and effects rentals">
                     <a href="/services/event-lighting" data-spa-href="#rentals?cat=Event%20Lighting">Event Lighting</a><a href="/services/cold-sparklers" data-spa-href="#rentals?cat=Special%20Effects">Special Effects</a>
                   </nav>
                 </article>
                 <article class="experience-category-card experience-category-movie">
                   <h3><a href="/services" data-spa-href="#rentals?cat=Event%20Experiences">Event Experiences</a></h3>
-                  <img src="assets/beantown/experience-movie.png" alt="Photo booths, silent disco headphones and inflatable outdoor movie screen rentals in Boston" width="824" height="549" loading="lazy" decoding="async" />
+                  <img src="assets/beantown/experience-movie.webp" alt="Photo booths, silent disco headphones and inflatable outdoor movie screen rentals in Boston" width="824" height="549" loading="lazy" decoding="async" />
                   <nav class="experience-category-links" aria-label="Event experience rentals">
                     <a href="/services/photo-booth" data-spa-href="#rentals?cat=Photo%20Booths">Photo Booths</a><a href="/services/silent-disco" data-spa-href="#rentals?cat=Silent%20Disco">Silent Disco</a><a href="/services/outdoor-movies" data-spa-href="#rentals?cat=Outdoor%20Movies">Outdoor Movies</a>
                   </nav>
@@ -2769,19 +2996,19 @@ ${JSON.stringify(schemaGraph, null, 2)}
               <a class="ebf-cta" href="#bundles">Browse Event Bundles</a>
             </div>
             <div class="ebf-visual" aria-hidden="true">
-              <div class="ebf-photo"><img src="assets/beantown/event-bundles-stage.jpg" alt="Boston live event audio, stage lighting and LED screen production bundle" loading="lazy" decoding="async" /></div>
-              <img class="ebf-speaker" src="assets/beantown/event-bundles-speaker.png" alt="Commercial powered PA speaker system for Boston event audio bundles" loading="lazy" decoding="async" />
+              <div class="ebf-photo"><img src="assets/beantown/event-bundles-stage.webp" alt="Boston live event audio, stage lighting and LED screen production bundle" loading="lazy" decoding="async" /></div>
+              <img class="ebf-speaker" src="assets/beantown/event-bundles-speaker.webp" alt="Commercial powered PA speaker system for Boston event audio bundles" loading="lazy" decoding="async" />
             </div>
           </section>
           <section class="why-beantown" aria-labelledby="why-beantown-title">
             <h2 id="why-beantown-title">Why Beantown?</h2>
             <div class="why-beantown-grid">
-              <article class="why-beantown-item"><img src="assets/beantown/why-speakers.png" alt="Powered PA speaker and subwoofer rentals in Boston Massachusetts" loading="lazy" decoding="async" /><h3>Sound That Sets the Mood</h3><p>Speakers and audio equipment for speeches, celebrations and everything in between.</p></article>
-              <article class="why-beantown-item"><img src="assets/beantown/why-lighting.png" alt="Wireless event uplighting and cold sparkler machine rentals" loading="lazy" decoding="async" /><h3>Light Up the Moment</h3><p>Event lighting to set the tone, highlight the action and bring your space to life.</p></article>
-              <article class="why-beantown-item"><img src="assets/beantown/why-screen.png" alt="Indoor LED video screens and HD laser projector rentals" loading="lazy" decoding="async" /><h3>Go Big on Screen</h3><p>LED screens for presentations, event visuals and moments everyone should see.</p></article>
-              <article class="why-beantown-item"><img src="assets/beantown/why-microphone.png" alt="Wireless handheld, lavalier and push-to-talk conference microphone rentals" loading="lazy" decoding="async" /><h3>Every Voice. Every Beat.</h3><p>Microphones and headphones for hosts, performers and immersive listening.</p></article>
-              <article class="why-beantown-item"><img src="assets/beantown/why-movie.png" alt="Inflatable outdoor movie screen rental Boston" loading="lazy" decoding="async" /><h3>Movie Nights, Reimagined</h3><p>Inflatable screens for outdoor films, watch parties and larger-than-life viewing.</p></article>
-              <article class="why-beantown-item"><img src="assets/beantown/why-dj.png" alt="Pioneer CDJ-3000, Technics 1200 turntables and DJ board rentals" loading="lazy" decoding="async" /><h3>Bring the Party</h3><p>DJ setups and rental gear to put music at the heart of your celebration.</p></article>
+              <article class="why-beantown-item"><img src="assets/beantown/why-speakers.webp" alt="Powered PA speaker and subwoofer rentals in Boston Massachusetts" loading="lazy" decoding="async" /><h3>Sound That Sets the Mood</h3><p>Speakers and audio equipment for speeches, celebrations and everything in between.</p></article>
+              <article class="why-beantown-item"><img src="assets/beantown/why-lighting.webp" alt="Wireless event uplighting and cold sparkler machine rentals" loading="lazy" decoding="async" /><h3>Light Up the Moment</h3><p>Event lighting to set the tone, highlight the action and bring your space to life.</p></article>
+              <article class="why-beantown-item"><img src="assets/beantown/why-screen.webp" alt="Indoor LED video screens and HD laser projector rentals" loading="lazy" decoding="async" /><h3>Go Big on Screen</h3><p>LED screens for presentations, event visuals and moments everyone should see.</p></article>
+              <article class="why-beantown-item"><img src="assets/beantown/why-microphone.webp" alt="Wireless handheld, lavalier and push-to-talk conference microphone rentals" loading="lazy" decoding="async" /><h3>Every Voice. Every Beat.</h3><p>Microphones and headphones for hosts, performers and immersive listening.</p></article>
+              <article class="why-beantown-item"><img src="assets/beantown/why-movie.webp" alt="Inflatable outdoor movie screen rental Boston" loading="lazy" decoding="async" /><h3>Movie Nights, Reimagined</h3><p>Inflatable screens for outdoor films, watch parties and larger-than-life viewing.</p></article>
+              <article class="why-beantown-item"><img src="assets/beantown/why-dj.webp" alt="Pioneer CDJ-3000, Technics 1200 turntables and DJ board rentals" loading="lazy" decoding="async" /><h3>Bring the Party</h3><p>DJ setups and rental gear to put music at the heart of your celebration.</p></article>
             </div>
           </section>
           <section class="section faq-section faq9-section" id="faq">
@@ -2812,7 +3039,7 @@ ${JSON.stringify(schemaGraph, null, 2)}
         <div class="footer-grid">
           <div>
             <div class="brand footer-brand">
-              <img class="brand-logo" src="assets/beantown/beantown-logo-white.png" alt="Beantown Audio Rentals" width="1161" height="558" />
+              <img class="brand-logo" src="assets/beantown/beantown-logo-white.webp" alt="Beantown Audio Rentals" width="600" height="288" />
             </div>
             <p class="muted">
               Premium event technology, delivered without the stress.
@@ -2950,7 +3177,7 @@ function writeSitemap() {
       }
       return {
         loc: `${DOMAIN}${p.urlPath}`,
-        priority: ["speaker-rentals", "audio", "dj-equipment-rentals", "projector-rentals", "cold-sparklers", "indoorledwall", "microphone-rentals", "corporate-events", "outdoor-movies", "rhode-island-av-rentals", "dry-ice-machine", "wedding-av-rentals"].includes(p.slug) ? "0.9" : "0.8",
+        priority: ["speaker-rentals", "audio", "dj-equipment-rentals", "projector-rentals", "cold-sparklers", "indoorledwall", "microphone-rentals", "corporate-events", "outdoor-movies", "rhode-island-av-rentals", "dry-ice-machine", "wedding-av-rentals", "av-rental-pricing", "cambridge-somerville-av-rentals", "massachusetts-av-rentals"].includes(p.slug) ? "0.9" : "0.8",
         freq: "weekly",
         images: imgs,
       };
