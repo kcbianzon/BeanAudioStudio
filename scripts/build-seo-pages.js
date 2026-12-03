@@ -64,9 +64,9 @@ const SERVICE_PAGES = [
     title: "Speaker & Party Speaker Rental Boston | From $65",
     description:
       "Rent powered PA & party speakers from $65/day near you in Boston, MA & RI. QSC & JBL Bluetooth party speakers, Small–Large PA sound systems & subs with delivery.",
-    altNames: ["Boston Speaker Rental", "Rent Party Speakers Near Me", "Rent Speakers Boston, MA", "Outdoor Audio Boston", "Sound System Rental Near Me", "PA Speaker Rental Massachusetts", "Speaker Rental RI"],
+    altNames: ["Boston Speaker Rental", "Rent a Speaker", "Speaker Rental Near Me", "Speakers for Rent Near Me", "Rent Party Speakers Near Me", "Rent Speakers Boston, MA", "Outdoor Audio Boston", "Sound System Rental Near Me", "PA Speaker Rental Massachusetts", "Speaker Rental RI"],
     h1: "Speaker & Party Speaker Rentals in Boston, MA & RI",
-    lead: "Rent powered PA speakers, Bluetooth party speakers, outdoor audio Boston setups, concert line arrays, and complete sound systems from $65/day—delivered, set up, and soundchecked across Boston, Massachusetts, and Rhode Island.",
+    lead: "Need to rent a speaker or find speakers for rent near me? Rent powered PA speakers, Bluetooth party speakers, outdoor audio Boston setups, concert line arrays, and complete sound systems from $65/day—delivered, set up, and soundchecked across Boston, Massachusetts, and Rhode Island.",
     heroBullets: [
       "Powered 12″ & 15″ PA speakers ($65), stage monitors ($55) & line arrays",
       "Party speaker packages scaled from 30-guest backyards to 500+ attendees",
@@ -75,7 +75,7 @@ const SERVICE_PAGES = [
     categoryFilter: "Audio & Speakers",
     guideHeading: "How to Choose the Right Speaker, Outdoor Audio or PA System Rental (Boston & RI)",
     guideHtmlParagraphs: [
-      `When you need to <strong>rent speakers</strong>, book <strong>PA system rentals</strong>, find a <strong>sound system rental near me</strong>, or set up weather-ready <strong>outdoor audio in Boston</strong>, Greater Massachusetts, or Rhode Island, start with your guest count and room or open-air acoustics. Our single powered PA speakers ($65/day) or Small Audio Package ($199+, 2 speakers + mixer + mic) cover backyard parties, cocktail hours, and conference speeches up to 50 guests cleanly via Bluetooth, 3.5mm AUX, or balanced XLR.`,
+      `When you need to <strong>rent a speaker</strong>, search for <strong>speaker rental near me</strong> or <strong>speakers for rent near me</strong>, book <strong>PA system rentals</strong>, find a <strong>sound system rental near me</strong>, or set up weather-ready <strong>outdoor audio in Boston</strong>, Greater Massachusetts, or Rhode Island, start with your guest count and room or open-air acoustics. Our single powered PA speakers ($65/day) or Small Audio Package ($199+, 2 speakers + mixer + mic) cover backyard parties, cocktail hours, and conference speeches up to 50 guests cleanly via Bluetooth, 3.5mm AUX, or balanced XLR.`,
       `For 50–150 guests (weddings, graduation parties, corporate receptions), step up to our <a href="/audio">Medium Audio Package ($349+)</a> with four tops and optional <a href="/services/subwoofer-rentals">powered 18&Prime; subwoofers</a> ($75+). Large 150–500+ attendee dances and outdoor concerts pair our Large Line Array PA system ($880+) with <a href="/microphone-rentals">Shure QLX-D wireless, Countryman &amp; delegate mics</a>, <a href="/services/dj-equipment-rentals">DJ gear</a>, and <a href="/services/audio-mixers">Behringer X32 digital mixers</a>—with full service into <a href="/services/rhode-island-av-rentals">Providence, Newport &amp; Warwick, RI</a>.`,
       `Every <strong>speaker rental</strong> includes heavy-duty tripod stands, surge-protected power cords, and balanced XLR/Bluetooth/laptop interconnect cabling. Choose budget-friendly self-pickup or turnkey delivery, clean taped cabling, room EQ tuning, and pickup after your <a href="/services/wedding-av-rentals">wedding</a> or <a href="/services/corporate-events">corporate event</a>.`,
     ],
@@ -1112,6 +1112,122 @@ const SERVICE_PAGES = [
       },
     ],
   },
+  {
+    slug: "worcester-metrowest-av-rentals",
+    urlPath: "/services/worcester-metrowest-av-rentals",
+    navLabel: "Worcester & MetroWest AV",
+    categoryLabel: "Worcester · Framingham · Natick · Waltham · Newton",
+    hashCategory: "Audio & Speakers",
+    title: "AV, Speaker & Sound Rental Worcester & MetroWest | Beantown",
+    description:
+      "Commercial AV rentals, speaker rentals ($65+), PA sound systems ($199+), wireless & delegate mics, projectors & LED walls in Worcester, Waltham, Newton & MetroWest MA.",
+    altNames: [
+      "Speaker Rental Worcester MA",
+      "Audio Visual Rental Worcester Massachusetts",
+      "MetroWest Event AV Rental Framingham Natick",
+      "Waltham Newton Corporate AV Rental",
+      "Sound System Rental Worcester MA",
+    ],
+    h1: "Audio Visual, Speaker & Sound System Rentals in Worcester & MetroWest, MA",
+    lead: "Turnkey commercial AV rentals, PA speakers ($65+), Shure wireless & delegate conference mics, 5,000+ lumen laser projectors, and 2.67mm LED video walls delivered across Worcester, Framingham, Natick, Waltham, Newton, Wellesley, and Marlborough, MA.",
+    heroBullets: [
+      "Direct I-90 / Mass Pike dispatch for Worcester, Framingham, Natick, Waltham & Newton",
+      "Experienced with corporate office parks, Mechanics Hall, DCU Center & college campuses (WPI, Holy Cross, Brandeis, Bentley)",
+      "Transparent published daily pricing, COI readiness & optional dedicated FOH engineers",
+    ],
+    productIds: [
+      "small-audio",
+      "medium-audio",
+      "large-audio",
+      "powered-speakers",
+      "mic-presentation-package",
+      "ptt-mic",
+      "mixer-x32",
+      "laser-projector",
+      "fastfold-screen",
+      "tv-75",
+      "led-12",
+      "movie-26",
+    ],
+    guideHeading: "Dependable Corporate, Campus & Event AV Across Worcester & MetroWest MA",
+    guideHtmlParagraphs: [
+      `Corporate headquarters along Route 128 and the Mass Pike (Waltham, Newton, Wellesley, Natick, Framingham, and Marlborough) and major Worcester institutions (WPI, College of the Holy Cross, Clark University, Mechanics Hall, and DCU Center exhibitors) need commercial <strong>AV rentals</strong> and <strong>sound system services in MA</strong> without downtown hotel markups. Our crew delivers pre-tested <a href="/audio">PA sound packages</a> ($199–$880+), <a href="/microphone-rentals">Shure QLX-D wireless &amp; push-to-talk delegate microphones</a> ($35–$65), <a href="/services/projector-rentals">high-lumen laser projectors</a>, and <a href="/services/indoorledwall">seamless indoor LED video walls</a> directly to your loading dock.`,
+      `Hosting a campus quad movie night, wedding reception, or town festival in Central Massachusetts? Combine our <a href="/services/outdoor-movies">12ft–40ft inflatable outdoor movie screens with projector and speakers</a>, <a href="/services/dj-equipment-rentals">Pioneer CDJ-3000 DJ gear</a>, <a href="/services/cold-sparklers">indoor-safe cold sparklers</a>, and <a href="/services/dry-ice-machine">Dancing on a Cloud dry ice fog</a>—or compare every item on our <a href="/services/av-rental-pricing">published Boston &amp; MA AV pricing guide</a>.`,
+    ],
+    related: ["massachusetts-av-rentals", "corporate-events", "av-rental-pricing", "audio", "speaker-rentals", "cambridge-somerville-av-rentals"],
+    faqs: [
+      {
+        q: "Do you deliver speaker and AV equipment rentals to Worcester, Framingham, Natick, and Waltham?",
+        a: "Yes. We provide direct delivery, setup, soundcheck, and teardown throughout Worcester, Shrewsbury, Marlborough, Framingham, Natick, Wellesley, Newton, Waltham, and all of MetroWest Massachusetts.",
+      },
+      {
+        q: "Can Worcester and MetroWest universities or corporations book with Net-30 invoicing and COIs?",
+        a: "Yes. We supply Certificates of Insurance (COI) for venues and corporate campuses across Worcester and Route 128, and accept corporate cards, ACH, checks, and approved Net-30 PO invoicing.",
+      },
+      {
+        q: "What AV equipment is most popular for MetroWest corporate meetings and Worcester events?",
+        a: "Corporate teams frequently book our Medium Audio Package ($349+), Push-to-Talk delegate mics ($35), Shure QLX-D lavalier kits ($120), 65″–75″ 4K rolling TVs ($250–$350), laser projectors ($175), and 4K Zoom/Teams hybrid live streaming kits ($621+).",
+      },
+    ],
+  },
+  {
+    slug: "cape-cod-south-shore-av-rentals",
+    urlPath: "/services/cape-cod-south-shore-av-rentals",
+    navLabel: "Cape Cod & South Shore AV",
+    categoryLabel: "Cape Cod · Hyannis · Falmouth · Plymouth · Quincy",
+    hashCategory: "Audio & Speakers",
+    title: "Wedding & Event AV Rental Cape Cod & South Shore | Beantown",
+    description:
+      "Rent wedding sound equipment ($199+), tented PA speakers ($65+), wireless ceremony mics, battery uplights, silent disco & outdoor movies on Cape Cod & South Shore MA.",
+    altNames: [
+      "Cape Cod Wedding Sound Equipment Rental",
+      "Speaker Rental Cape Cod MA",
+      "South Shore Event AV Rental Quincy Hingham Plymouth",
+      "Outdoor Wedding PA System Rental Cape Cod",
+      "Silent Disco Rental Cape Cod",
+    ],
+    h1: "Wedding Sound, Speaker & Event AV Rentals on Cape Cod & the South Shore, MA",
+    lead: "Coastal-ready wedding ceremony & tented reception PA systems ($199+), discreet Shure wireless officiant mics ($65), 100% cord-free battery uplighting, curfew-friendly silent disco packs, and beachfront inflatable movie screens delivered across Quincy, Hingham, Plymouth, Falmouth, Hyannis, and Chatham.",
+    heroBullets: [
+      "Serving Quincy, Braintree, Weymouth, Hingham, Scituate, Plymouth, Falmouth, Hyannis & Chatham",
+      "Separate ceremony, cocktail lawn & tented reception audio setups built to cut through coastal breeze",
+      "Cord-free battery LED uplighting ($150/6), Dancing on a Cloud dry ice fog & late-night silent disco",
+    ],
+    productIds: [
+      "small-audio",
+      "medium-audio",
+      "qlxd-lavalier",
+      "qlxd-handheld",
+      "sub-ks212c",
+      "dj-standard-pkg",
+      "uplights-6",
+      "wedding-lighting",
+      "cold-spark-2",
+      "dry-ice-cloud",
+      "silent-100",
+      "movie-16",
+    ],
+    guideHeading: "Tented Coastal Wedding Audio, Curfew-Safe Silent Disco & South Shore AV",
+    guideHtmlParagraphs: [
+      `Outdoor ceremonies and tented receptions across Cape Cod (Falmouth, Hyannis, Chatham, Barnstable, and Brewster) and the South Shore (Quincy, Hingham, Cohasset, Duxbury, and Plymouth) face two classic challenges: ocean wind swallowing spoken vows, and strict 10:00 PM town noise ordinances. We solve both by pairing directional <a href="/microphone-rentals">Shure QLX-D wireless lavaliers with windscreens</a> ($65) and <a href="/audio">multi-zone PA speaker systems</a> ($199–$349+) for crisp ceremony and cocktail coverage—then seamlessly switching your after-party to <a href="/services/silent-disco">3-channel wireless LED silent disco headphones</a> ($500–$2,500) when town curfews start.`,
+      `Keep tent power draws clean and cable-free with our <a href="/services/event-lighting">100% wireless battery Chauvet Freedom Par uplighting</a> ($150/6), add drama to your first dance with <a href="/services/dry-ice-machine">Dancing on a Cloud dry ice low fog</a> ($295+) or <a href="/services/cold-sparklers">indoor/tent-safe cold sparklers</a> ($350+), or host a resort lawn screening with our <a href="/services/outdoor-movies">inflatable outdoor movie screen packages</a> ($549–$1,899). Review all transparent rates on our <a href="/services/av-rental-pricing">published AV pricing guide</a>.`,
+    ],
+    related: ["wedding-av-rentals", "massachusetts-av-rentals", "silent-disco", "event-lighting", "av-rental-pricing", "rhode-island-av-rentals"],
+    faqs: [
+      {
+        q: "Do you deliver wedding sound equipment and speakers to Cape Cod and the South Shore?",
+        a: "Yes. Our technicians deliver, set up, soundcheck, and tear down across Quincy, Braintree, Weymouth, Hingham, Cohasset, Marshfield, Duxbury, Plymouth, Bourne, Falmouth, Mashpee, Hyannis, Barnstable, Chatham, and Orleans.",
+      },
+      {
+        q: "How do we handle strict 10 PM outdoor noise curfews at Cape Cod wedding venues?",
+        a: "Many Cape Cod and South Shore couples run our QSC PA speakers and cardioid subwoofers through dinner and prime dancing, then transition straight into our 3-channel wireless LED Silent Disco packages (50–300 headphones, $500–$2,500) so guests dance past midnight with zero external noise complaints.",
+      },
+      {
+        q: "Are your uplights battery-powered for outdoor wedding tents with limited outlets?",
+        a: "Yes. Our Chauvet Freedom Par H9 LED uplights ($150 for 6 units) are 100% wireless and battery-powered for up to 8–12 hours, eliminating messy power extension cords around tent poles and dance floors.",
+      },
+    ],
+  },
 ];
 
 // Write styles append cleanly (idempotent marker)
@@ -1603,12 +1719,12 @@ function usAreaServedList() {
 
 function organizationSchemaNode() {
   return {
-    "@type": ["LocalBusiness", "Organization"],
+    "@type": ["EntertainmentBusiness", "LocalBusiness", "Organization"],
     "@id": `${DOMAIN}/#organization`,
     name: "Beantown Audio Rentals",
-    alternateName: "Beantown Audio Visual",
+    alternateName: ["Beantown Audio Visual", "Beantown AV"],
     description:
-      "Boston & Massachusetts audio-visual equipment rental & sound system services in MA: audio equipment rentals, PA system rentals, powered speakers, DJ equipment, wireless & push-to-talk delegate microphones, corporate event AV, HD laser projectors, LED video walls, lighting, cold sparklers, dry ice machines, silent disco & photo booths.",
+      "Boston, Massachusetts & New England audio-visual equipment rental & sound system services in MA: audio equipment rentals, PA system rentals, powered speakers, DJ equipment, wireless & push-to-talk delegate microphones, corporate event AV, HD laser projectors, LED video walls, lighting, cold sparklers, dry ice machines, silent disco & photo booths.",
     url: `${DOMAIN}/`,
     logo: {
       "@type": "ImageObject",
@@ -1619,6 +1735,20 @@ function organizationSchemaNode() {
     image: OG_IMAGE,
     telephone: "+1-978-601-5473",
     email: "info@beantownaudiorentals.com",
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: "+1-978-601-5473",
+        email: "info@beantownaudiorentals.com",
+        contactType: "reservations",
+        areaServed: "US",
+        availableLanguage: "English",
+      },
+    ],
+    founders: [
+      { "@type": "Person", name: "Calvin Reid" },
+      { "@type": "Person", name: "Yaw Boateng" },
+    ],
     priceRange: "$$",
     currenciesAccepted: "USD",
     paymentAccepted: "Cash, Credit Card, Debit Card, ACH Bank Transfer, Corporate Check",
@@ -1634,15 +1764,28 @@ function organizationSchemaNode() {
       latitude: 42.3601,
       longitude: -71.0589,
     },
+    serviceArea: {
+      "@type": "GeoCircle",
+      geoMidpoint: {
+        "@type": "GeoCoordinates",
+        latitude: 42.3601,
+        longitude: -71.0589,
+      },
+      geoRadius: "160000",
+    },
     areaServed: usAreaServedList(),
     knowsAbout: [
       "Audio-Visual Equipment Rental",
       "Audio and Visual Equipment Rental",
       "Audio Visual Equipment Rental Service",
+      "AV Rentals",
       "Rent AV Equipment Near Me",
       "Rent Audio Equipment Near Me",
       "Audio Rentals Near Me",
       "Audio Rental Equipment Near Me",
+      "Rent a Speaker",
+      "Speaker Rental Near Me",
+      "Speakers for Rent Near Me",
       "Sound System Rental Near Me",
       "Outdoor Audio Boston",
       "AV Companies Near Me",
@@ -1680,8 +1823,8 @@ function organizationSchemaNode() {
           "Saturday",
           "Sunday",
         ],
-        opens: "08:00",
-        closes: "20:00",
+        opens: "00:00",
+        closes: "23:59",
       },
     ],
     hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJXw44D_Tanw4RbnwolfVca-A",
@@ -1700,6 +1843,32 @@ function websiteSchemaNode() {
     url: `${DOMAIN}/`,
     inLanguage: "en-US",
     publisher: { "@id": `${DOMAIN}/#organization` },
+  };
+}
+
+function webPageSchemaNode({ url, name, headline, description, abstractText }) {
+  return {
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name,
+    headline: headline || name,
+    description,
+    ...(abstractText ? { abstract: abstractText } : {}),
+    inLanguage: "en-US",
+    isPartOf: { "@id": `${DOMAIN}/#website` },
+    about: { "@id": `${DOMAIN}/#organization` },
+    spatialCoverage: {
+      "@type": "Place",
+      name: "Greater Boston, Massachusetts, Rhode Island & New England, United States",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Boston",
+        addressRegion: "MA",
+        postalCode: "02108",
+        addressCountry: "US",
+      },
+    },
   };
 }
 
@@ -1935,6 +2104,13 @@ function renderServicePage(spec) {
     "@graph": [
       organizationSchemaNode(),
       websiteSchemaNode(),
+      webPageSchemaNode({
+        url: canonicalUrl,
+        name: spec.title,
+        headline: spec.h1,
+        description: spec.description,
+        abstractText: `${spec.lead} Serving Boston, Cambridge, Somerville, Worcester, Cape Cod, Massachusetts, Rhode Island, and Southern New Hampshire, United States.`,
+      }),
       {
         "@type": "BreadcrumbList",
         itemListElement: [
@@ -2846,6 +3022,14 @@ function renderHomepage() {
     "@graph": [
       org,
       websiteSchemaNode(),
+      webPageSchemaNode({
+        url: `${DOMAIN}/`,
+        name: homeTitle,
+        headline: "Boston Audio Visual, Speaker, Microphone, DJ, LED Wall & Event Equipment Rentals in MA & RI",
+        description: homeDesc,
+        abstractText:
+          "Beantown Audio Rentals is a Boston, Massachusetts (02108) audio-visual equipment rental and event production company serving Greater Boston, Cambridge, Somerville, Worcester, Cape Cod, Massachusetts, Rhode Island, and Southern New Hampshire (United States). Rent powered PA speakers ($65+), complete sound system packages ($199–$880+), Shure QLX-D wireless & push-to-talk delegate mics ($20–$65), Behringer X32 mixers ($150), Pioneer CDJ-3000 DJ gear, laser projectors ($175), 65\"–75\" 4K TVs, 2.67mm indoor LED walls ($1,150+), outdoor mobile LED trailers ($2,600+), 12ft–40ft inflatable movie screens ($549–$1,899), wireless uplighting, cold sparklers, dry ice cloud fog, silent disco, and photo booths.",
+      }),
       {
         "@type": "FAQPage",
         "@id": `${DOMAIN}/#faq`,
@@ -3177,7 +3361,7 @@ function writeSitemap() {
       }
       return {
         loc: `${DOMAIN}${p.urlPath}`,
-        priority: ["speaker-rentals", "audio", "dj-equipment-rentals", "projector-rentals", "cold-sparklers", "indoorledwall", "microphone-rentals", "corporate-events", "outdoor-movies", "rhode-island-av-rentals", "dry-ice-machine", "wedding-av-rentals", "av-rental-pricing", "cambridge-somerville-av-rentals", "massachusetts-av-rentals"].includes(p.slug) ? "0.9" : "0.8",
+        priority: ["speaker-rentals", "audio", "dj-equipment-rentals", "projector-rentals", "cold-sparklers", "indoorledwall", "microphone-rentals", "corporate-events", "outdoor-movies", "rhode-island-av-rentals", "dry-ice-machine", "wedding-av-rentals", "av-rental-pricing", "cambridge-somerville-av-rentals", "massachusetts-av-rentals", "worcester-metrowest-av-rentals", "cape-cod-south-shore-av-rentals"].includes(p.slug) ? "0.9" : "0.8",
         freq: "weekly",
         images: imgs,
       };

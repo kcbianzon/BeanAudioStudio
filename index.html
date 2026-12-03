@@ -37,13 +37,17 @@
   "@graph": [
     {
       "@type": [
+        "EntertainmentBusiness",
         "LocalBusiness",
         "Organization"
       ],
       "@id": "https://www.beantownaudiorentals.com/#organization",
       "name": "Beantown Audio Rentals",
-      "alternateName": "Beantown Audio Visual",
-      "description": "Boston & Massachusetts audio-visual equipment rental & sound system services in MA: audio equipment rentals, PA system rentals, powered speakers, DJ equipment, wireless & push-to-talk delegate microphones, corporate event AV, HD laser projectors, LED video walls, lighting, cold sparklers, dry ice machines, silent disco & photo booths.",
+      "alternateName": [
+        "Beantown Audio Visual",
+        "Beantown AV"
+      ],
+      "description": "Boston, Massachusetts & New England audio-visual equipment rental & sound system services in MA: audio equipment rentals, PA system rentals, powered speakers, DJ equipment, wireless & push-to-talk delegate microphones, corporate event AV, HD laser projectors, LED video walls, lighting, cold sparklers, dry ice machines, silent disco & photo booths.",
       "url": "https://www.beantownaudiorentals.com/",
       "logo": {
         "@type": "ImageObject",
@@ -54,6 +58,26 @@
       "image": "https://www.beantownaudiorentals.com/assets/beantown/69667bc6a8aed9344088bb03_Screenshot-2025-01-16-at-1-24-21-PM-p-1600.png",
       "telephone": "+1-978-601-5473",
       "email": "info@beantownaudiorentals.com",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+1-978-601-5473",
+          "email": "info@beantownaudiorentals.com",
+          "contactType": "reservations",
+          "areaServed": "US",
+          "availableLanguage": "English"
+        }
+      ],
+      "founders": [
+        {
+          "@type": "Person",
+          "name": "Calvin Reid"
+        },
+        {
+          "@type": "Person",
+          "name": "Yaw Boateng"
+        }
+      ],
       "priceRange": "$$",
       "currenciesAccepted": "USD",
       "paymentAccepted": "Cash, Credit Card, Debit Card, ACH Bank Transfer, Corporate Check",
@@ -68,6 +92,15 @@
         "@type": "GeoCoordinates",
         "latitude": 42.3601,
         "longitude": -71.0589
+      },
+      "serviceArea": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": 42.3601,
+          "longitude": -71.0589
+        },
+        "geoRadius": "160000"
       },
       "areaServed": [
         {
@@ -206,10 +239,14 @@
         "Audio-Visual Equipment Rental",
         "Audio and Visual Equipment Rental",
         "Audio Visual Equipment Rental Service",
+        "AV Rentals",
         "Rent AV Equipment Near Me",
         "Rent Audio Equipment Near Me",
         "Audio Rentals Near Me",
         "Audio Rental Equipment Near Me",
+        "Rent a Speaker",
+        "Speaker Rental Near Me",
+        "Speakers for Rent Near Me",
         "Sound System Rental Near Me",
         "Outdoor Audio Boston",
         "AV Companies Near Me",
@@ -247,8 +284,8 @@
             "Saturday",
             "Sunday"
           ],
-          "opens": "08:00",
-          "closes": "20:00"
+          "opens": "00:00",
+          "closes": "23:59"
         }
       ],
       "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJXw44D_Tanw4RbnwolfVca-A",
@@ -370,6 +407,33 @@
       "inLanguage": "en-US",
       "publisher": {
         "@id": "https://www.beantownaudiorentals.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.beantownaudiorentals.com/#webpage",
+      "url": "https://www.beantownaudiorentals.com/",
+      "name": "Boston Audio Visual Rentals | Beantown Audio Rentals",
+      "headline": "Boston Audio Visual, Speaker, Microphone, DJ, LED Wall & Event Equipment Rentals in MA & RI",
+      "description": "Boston & RI audio visual & party speaker rentals from $65: sound systems, delegate mics, DJ gear, corporate AV, laser projectors, LED walls & dry ice fog.",
+      "abstract": "Beantown Audio Rentals is a Boston, Massachusetts (02108) audio-visual equipment rental and event production company serving Greater Boston, Cambridge, Somerville, Worcester, Cape Cod, Massachusetts, Rhode Island, and Southern New Hampshire (United States). Rent powered PA speakers ($65+), complete sound system packages ($199–$880+), Shure QLX-D wireless & push-to-talk delegate mics ($20–$65), Behringer X32 mixers ($150), Pioneer CDJ-3000 DJ gear, laser projectors ($175), 65\"–75\" 4K TVs, 2.67mm indoor LED walls ($1,150+), outdoor mobile LED trailers ($2,600+), 12ft–40ft inflatable movie screens ($549–$1,899), wireless uplighting, cold sparklers, dry ice cloud fog, silent disco, and photo booths.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://www.beantownaudiorentals.com/#website"
+      },
+      "about": {
+        "@id": "https://www.beantownaudiorentals.com/#organization"
+      },
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Greater Boston, Massachusetts, Rhode Island & New England, United States",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Boston",
+          "addressRegion": "MA",
+          "postalCode": "02108",
+          "addressCountry": "US"
+        }
       }
     },
     {
@@ -673,6 +737,8 @@
             <a href="/services/av-rental-pricing">AV Rental Pricing</a>
             <a href="/services/cambridge-somerville-av-rentals">Cambridge &amp; Somerville AV</a>
             <a href="/services/massachusetts-av-rentals">Massachusetts AV</a>
+            <a href="/services/worcester-metrowest-av-rentals">Worcester &amp; MetroWest AV</a>
+            <a href="/services/cape-cod-south-shore-av-rentals">Cape Cod &amp; South Shore AV</a>
             <a href="/services">All Services</a>
             <a href="/about">About Beantown</a>
             <a href="/contact">Contact &amp; Quote</a>

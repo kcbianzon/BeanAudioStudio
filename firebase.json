@@ -211,7 +211,7 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:speaker-rental-boston|boston-speaker-rentals?)/?$",
+        "regex": "(?i)^/(?:speaker-rental-boston|boston-speaker-rentals?|rent-a-speaker|speaker-rental-near-me|speakers-for-rent-near-me)/?$",
         "destination": "/services/speaker-rentals",
         "type": 301
       },
@@ -291,8 +291,18 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:massachusetts-av-rentals?|ma-av-rentals?|worcester-av-rentals?|cape-cod-av-rentals?)/?$",
+        "regex": "(?i)^/(?:massachusetts-av-rentals?|ma-av-rentals?)/?$",
         "destination": "/services/massachusetts-av-rentals",
+        "type": 301
+      },
+      {
+        "regex": "(?i)^/(?:worcester-av-rentals?|worcester-speaker-rentals?|metrowest-av-rentals?|framingham-av-rentals?|waltham-av-rentals?)/?$",
+        "destination": "/services/worcester-metrowest-av-rentals",
+        "type": 301
+      },
+      {
+        "regex": "(?i)^/(?:cape-cod-av-rentals?|cape-cod-speaker-rentals?|south-shore-av-rentals?|plymouth-av-rentals?|hyannis-av-rentals?)/?$",
+        "destination": "/services/cape-cod-south-shore-av-rentals",
         "type": 301
       },
       {
