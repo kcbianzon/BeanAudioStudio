@@ -271,12 +271,12 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:audiovisual-rentals?|av-rentals?|av-rental-boston|boston-av-rental|av-equipment|rent-av-equipment(?:-near-me)?|av-companies-near-me|audio-and-visual-equipment-rentals?|audio-visual-equipment-rentals?(?:-services?)?|event-equipment-rentals?(?:-boston(?:-ma)?)?)/?$",
+        "regex": "(?i)^/(?:audiovisual-rentals?|av-rentals?|av-rental-boston|boston-av-rental|av-equipment|bulk-av-rentals?|audio-visual-rentals?-near-me|rent-av-equipment(?:-near-me)?|av-companies-near-me|audio-and-visual-equipment-rentals?|audio-visual-equipment-rentals?(?:-services?)?|event-equipment-rentals?(?:-boston(?:-ma)?)?)/?$",
         "destination": "/services",
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:boston-audio-rentals?|audio-rentals-near-me|audio-rental-equipment-near-me|outdoor-audio-boston|rent-audio-equipment(?:-near-me)?|audio-equipment-rentals?|audio-system-rentals?|sound-equipment-rentals?(?:-near-me)?|sound-equipment-in-ma|sound-system-services(?:-in-ma)?|sound-system-rentals?(?:-for-events|-near-me)?|pa-system-rentals?)/?$",
+        "regex": "(?i)^/(?:boston-audio-rentals?|audio-rentals-near-me|audio-rental-equipment-near-me|outdoor-audio-boston|rent-audio-equipment(?:-near-me)?|audio-equipment-rentals?|audio-system-rentals?|sound-equipment-rentals?(?:-near-me)?|sound-equipment-in-ma|commercial-sound-equipment(?:-in-ma)?|sound-system-services(?:-in-ma)?|sound-system-rentals?(?:-for-events|-near-me)?|pa-system-rentals?)/?$",
         "destination": "/audio",
         "type": 301
       },
@@ -306,7 +306,7 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:party-speaker-rentals?|rent-party-speakers(?:-near-me)?)/?$",
+        "regex": "(?i)^/(?:party-speaker-rentals?|rent-party-speakers(?:-near-me)?|line-array-speaker-rentals?|concert-speaker-rentals?)/?$",
         "destination": "/services/speaker-rentals",
         "type": 301
       },

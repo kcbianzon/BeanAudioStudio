@@ -64,19 +64,19 @@ const SERVICE_PAGES = [
     title: "Speaker & Party Speaker Rental Boston | From $65",
     description:
       "Rent powered PA & party speakers from $65/day near you in Boston, MA & RI. QSC & JBL Bluetooth party speakers, Small–Large PA sound systems & subs with delivery.",
-    altNames: ["Boston Speaker Rental", "Rent a Speaker", "Speaker Rental Near Me", "Speakers for Rent Near Me", "Rent Party Speakers Near Me", "Rent Speakers Boston, MA", "Outdoor Audio Boston", "Sound System Rental Near Me", "PA Speaker Rental Massachusetts", "Speaker Rental RI"],
+    altNames: ["Boston Speaker Rental", "Rent a Speaker", "Speaker Rental Near Me", "Speakers for Rent Near Me", "Rent Party Speakers Near Me", "Rent Speakers Boston, MA", "Outdoor Audio Boston", "Sound System Rental Near Me", "PA Speaker Rental Massachusetts", "Speaker Rental RI", "Line Array Speaker Rental", "Concert Speaker Rentals"],
     h1: "Speaker & Party Speaker Rentals in Boston, MA & RI",
-    lead: "Need to rent a speaker or find speakers for rent near me? Rent powered PA speakers, Bluetooth party speakers, outdoor audio Boston setups, concert line arrays, and complete sound systems from $65/day—delivered, set up, and soundchecked across Boston, Massachusetts, and Rhode Island.",
+    lead: "Need to rent a speaker, book a line array speaker rental, or find concert speaker rentals and speakers for rent near me? Rent powered PA speakers, Bluetooth party speakers, outdoor audio Boston setups, concert line arrays, and complete sound systems from $65/day—delivered, set up, and soundchecked across Boston, Massachusetts, New Hampshire, and Rhode Island.",
     heroBullets: [
-      "Powered 12″ & 15″ PA speakers ($65), stage monitors ($55) & line arrays",
+      "Powered 12″ & 15″ PA speakers ($65), stage monitors ($55) & concert line array speaker rentals",
       "Party speaker packages scaled from 30-guest backyards to 500+ attendees",
       "DIY self-pickup or full delivery, cabling & soundcheck across MA, RI & NH",
     ],
     categoryFilter: "Audio & Speakers",
-    guideHeading: "How to Choose the Right Speaker, Outdoor Audio or PA System Rental (Boston & RI)",
+    guideHeading: "How to Choose the Right Speaker, Line Array, Outdoor Audio or PA System Rental (Boston & RI)",
     guideHtmlParagraphs: [
-      `When you need to <strong>rent a speaker</strong>, search for <strong>speaker rental near me</strong> or <strong>speakers for rent near me</strong>, book <strong>PA system rentals</strong>, find a <strong>sound system rental near me</strong>, or set up weather-ready <strong>outdoor audio in Boston</strong>, Greater Massachusetts, or Rhode Island, start with your guest count and room or open-air acoustics. Our single powered PA speakers ($65/day) or Small Audio Package ($199+, 2 speakers + mixer + mic) cover backyard parties, cocktail hours, and conference speeches up to 50 guests cleanly via Bluetooth, 3.5mm AUX, or balanced XLR.`,
-      `For 50–150 guests (weddings, graduation parties, corporate receptions), step up to our <a href="/audio">Medium Audio Package ($349+)</a> with four tops and optional <a href="/services/subwoofer-rentals">powered 18&Prime; subwoofers</a> ($75+). Large 150–500+ attendee dances and outdoor concerts pair our Large Line Array PA system ($880+) with <a href="/microphone-rentals">Shure QLX-D wireless, Countryman &amp; delegate mics</a>, <a href="/services/dj-equipment-rentals">DJ gear</a>, and <a href="/services/audio-mixers">Behringer X32 digital mixers</a>—with full service into <a href="/services/rhode-island-av-rentals">Providence, Newport &amp; Warwick, RI</a>.`,
+      `When you need to <strong>rent a speaker</strong>, search for <strong>speaker rental near me</strong> or <strong>speakers for rent near me</strong>, book <strong>PA system rentals</strong>, find a <strong>sound system rental near me</strong>, or set up weather-ready <strong>outdoor audio in Boston</strong>, Greater Massachusetts, Southern New Hampshire, or Rhode Island, start with your guest count and room or open-air acoustics. Our single powered PA speakers ($65/day) or Small Audio Package ($199+, 2 speakers + mixer + mic) cover backyard parties, cocktail hours, and conference speeches up to 50 guests cleanly via Bluetooth, 3.5mm AUX, or balanced XLR.`,
+      `For 50–150 guests (weddings, graduation parties, corporate receptions), step up to our <a href="/audio">Medium Audio Package ($349+)</a> with four tops and optional <a href="/services/subwoofer-rentals">powered 18&Prime; subwoofers</a> ($75+). Large 150–500+ attendee dances, festivals, and live shows call for a dedicated <strong>line array speaker rental</strong> and <strong>concert speaker rentals</strong>: pair our Large Line Array PA system ($880+) with <a href="/microphone-rentals">Shure QLX-D wireless, Countryman &amp; delegate mics</a>, <a href="/services/dj-equipment-rentals">DJ gear</a>, and <a href="/services/audio-mixers">Behringer X32 digital mixers</a>—with full dispatch across MA, NH, and <a href="/services/rhode-island-av-rentals">Providence, Newport &amp; Warwick, RI</a>.`,
       `Every <strong>speaker rental</strong> includes heavy-duty tripod stands, surge-protected power cords, and balanced XLR/Bluetooth/laptop interconnect cabling. Choose budget-friendly self-pickup or turnkey delivery, clean taped cabling, room EQ tuning, and pickup after your <a href="/services/wedding-av-rentals">wedding</a> or <a href="/services/corporate-events">corporate event</a>.`,
     ],
     related: ["audio", "subwoofer-rentals", "microphone-rentals", "rhode-island-av-rentals", "dj-equipment-rentals", "audio-mixers"],
@@ -125,20 +125,25 @@ const SERVICE_PAGES = [
       "Audio Equipment Rental Near Me",
       "Sound Equipment in MA",
       "Sound System Services in MA",
+      "Commercial Sound Equipment in MA",
+      "Bulk AV Rental",
+      "Line Array Speaker Rental",
+      "Concert Speaker Rentals",
       "Audio-Visual Equipment Rental",
+      "Audio Visual Rentals Near Me",
       "Rent AV Equipment Near Me",
     ],
     h1: "Audio Equipment & Sound System Rentals for Events in Boston",
-    lead: "Turnkey Boston audio rentals, audio rentals near me, audio equipment rentals, PA system rentals, outdoor audio Boston packages, and sound system rentals for events combining powered PA speakers, Shure wireless microphones, mixers, and cabling—engineered for weddings, corporate summits, parties, and outdoor venues across MA & RI.",
+    lead: "Turnkey Boston audio rentals, commercial sound equipment in MA, audio equipment rentals, PA system rentals, concert line array speaker rentals, bulk AV rental packages, and sound system rentals for events combining powered PA speakers, Shure wireless microphones, mixers, and cabling—engineered for weddings, corporate summits, parties, and outdoor venues across MA, NH & RI.",
     heroBullets: [
-      "Small (up to 50), Medium (50–150) & Large (150+) complete event sound systems",
-      "Shop-tested PA gear with stands, Bluetooth/AUX input & redundant XLR cables",
-      "Self-pickup savings or full Boston, Massachusetts & Rhode Island delivery & setup",
+      "Small (up to 50), Medium (50–150) & Large Line Array (150+) complete event sound systems",
+      "Shop-tested commercial sound equipment in MA with stands, Bluetooth/AUX & redundant XLR cables",
+      "Self-pickup savings or full Boston, Massachusetts, New Hampshire & Rhode Island delivery & setup",
     ],
     productIds: ["small-audio", "medium-audio", "large-audio", "powered-speakers", "audio-monitors", "audio-cables-stands", "sub-kw181", "qlxd-handheld"],
-    guideHeading: "Turnkey Audio Equipment Rentals, PA System Rentals & Sound System Services in MA",
+    guideHeading: "Turnkey Commercial Sound Equipment in MA, PA System Rentals & Sound System Services",
     guideHtmlParagraphs: [
-      `Searching for <strong>audio rentals near me</strong>, <strong>audio rental equipment near me</strong>, <strong>audio equipment rentals</strong>, a <strong>sound system rental near me</strong>, a <strong>sound equipment rental</strong>, <strong>PA system rentals</strong>, or an <strong>audio system rental</strong> in Greater Boston shouldn't mean piecing together unfamiliar cables and amplifiers. As a full-service <strong>audio and visual equipment rental</strong> and <strong>audio-visual equipment rental</strong> provider offering turnkey <strong>sound system services in MA</strong> and high-output <strong>outdoor audio in Boston</strong>, our tiered <a href="/services/speaker-rentals">PA speaker &amp; audio packages</a> ($199–$880+) arrive pre-configured: Small Audio handles up to 50 guests, Medium Audio covers 50–150 guests across hotel ballrooms and tented receptions, and Large Audio adds concert line arrays and subs for 150–500+ attendees.`,
+      `Searching for <strong>audio rentals near me</strong>, <strong>audio rental equipment near me</strong>, <strong>commercial sound equipment in MA</strong>, a <strong>sound system rental near me</strong>, a <strong>sound equipment rental</strong>, <strong>PA system rentals</strong>, or a <strong>bulk AV rental</strong> in Greater Boston shouldn't mean piecing together unfamiliar cables and amplifiers. As a full-service <strong>audio and visual equipment rental</strong> and <strong>audio-visual equipment rental</strong> provider offering turnkey <strong>sound system services in MA</strong> and high-output <strong>outdoor audio in Boston</strong>, our tiered <a href="/services/speaker-rentals">PA speaker, concert speaker &amp; line array audio packages</a> ($199–$880+) arrive pre-configured: Small Audio handles up to 50 guests, Medium Audio covers 50–150 guests across hotel ballrooms and tented receptions, and Large Audio adds concert line arrays and subs for 150–500+ attendees.`,
       `Every <strong>sound equipment rental</strong> and <strong>audio equipment rental</strong> is bench-tested prior to dispatch and customizes cleanly with <a href="/microphone-rentals">Shure QLX-D wireless, Countryman &amp; delegate conference mics</a>, <a href="/services/audio-mixers">Behringer X32 / Allen &amp; Heath SQ-7 consoles</a>, stage monitors, <a href="/services/subwoofer-rentals">18-inch cardioid subwoofers</a>, <a href="/services/wedding-av-rentals">renting sound equipment for a wedding</a>, <a href="/services/corporate-events">corporate meetings AV support</a>, or full <a href="/services/rhode-island-av-rentals">Rhode Island audio delivery</a>.`,
       `Looking to <strong>rent audio equipment near me</strong> or <strong>rent AV equipment near me</strong> on a tight schedule? Choose fast self-pickup for compact speaker &amp; mic kits or schedule our Boston crew for early load-in, taped cabling, room tuning, soundcheck, and post-event pickup across Greater Boston and Massachusetts.`,
     ],
@@ -1068,14 +1073,17 @@ const SERVICE_PAGES = [
       "Audio and Visual Equipment Rental Massachusetts",
       "Sound System Services in MA",
       "Sound Equipment in MA",
+      "Commercial Sound Equipment in MA",
+      "Bulk AV Rental",
+      "Audio Visual Rentals Near Me",
       "Speaker Rental Worcester & Cape Cod MA",
     ],
     h1: "Massachusetts Audio, Speaker & Event AV Equipment Rentals",
-    lead: "Statewide audio and visual equipment rental and sound system services in MA—delivering commercial PA speakers ($65+), wireless & delegate mics, DJ gear, laser projectors, LED video walls, and inflatable movie screens across Boston, MetroWest, Worcester, North & South Shore, and Cape Cod.",
+    lead: "Statewide audio and visual equipment rental, bulk AV rental, commercial sound equipment in MA, and sound system services in MA—delivering commercial PA speakers ($65+), line arrays, wireless & delegate mics, DJ gear, laser projectors, LED video walls, and inflatable movie screens across Boston, MetroWest, Worcester, Lowell, North & South Shore, Cape Cod, and Southern New Hampshire.",
     heroBullets: [
-      "Serving Greater Boston, Waltham, Newton, Quincy, Salem, Worcester, Plymouth & Cape Cod",
-      "Turnkey sound equipment in MA ($199–$880+) with delivery, setup & on-site engineers",
-      "Transparent daily pricing with online itemized quoting & fast phone/text dispatch",
+      "Serving Boston, Cambridge, Waltham, Lowell, Andover, Worcester, Springfield, Plymouth & Cape Cod",
+      "Turnkey commercial sound equipment in MA ($199–$880+) & bulk AV rental multi-room packages",
+      "Transparent daily pricing, corporate Net-30 PO invoicing & fast phone/text dispatch",
     ],
     productIds: [
       "small-audio",
@@ -1708,11 +1716,38 @@ function usAreaServedList() {
     { "@type": "City", name: "Waltham", address: { "@type": "PostalAddress", addressLocality: "Waltham", addressRegion: "MA", addressCountry: "US" } },
     { "@type": "City", name: "Quincy", address: { "@type": "PostalAddress", addressLocality: "Quincy", addressRegion: "MA", addressCountry: "US" } },
     { "@type": "City", name: "Worcester", address: { "@type": "PostalAddress", addressLocality: "Worcester", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Lowell", address: { "@type": "PostalAddress", addressLocality: "Lowell", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Chelmsford", address: { "@type": "PostalAddress", addressLocality: "Chelmsford", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Andover", address: { "@type": "PostalAddress", addressLocality: "Andover", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Framingham", address: { "@type": "PostalAddress", addressLocality: "Framingham", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Natick", address: { "@type": "PostalAddress", addressLocality: "Natick", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Springfield", address: { "@type": "PostalAddress", addressLocality: "Springfield", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Amherst", address: { "@type": "PostalAddress", addressLocality: "Amherst", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Plymouth", address: { "@type": "PostalAddress", addressLocality: "Plymouth", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Hyannis", address: { "@type": "PostalAddress", addressLocality: "Hyannis", addressRegion: "MA", addressCountry: "US" } },
+    { "@type": "City", name: "Hudson", address: { "@type": "PostalAddress", addressLocality: "Hudson", addressRegion: "NH", addressCountry: "US" } },
+    { "@type": "City", name: "Nashua", address: { "@type": "PostalAddress", addressLocality: "Nashua", addressRegion: "NH", addressCountry: "US" } },
+    { "@type": "City", name: "Manchester", address: { "@type": "PostalAddress", addressLocality: "Manchester", addressRegion: "NH", addressCountry: "US" } },
+    { "@type": "City", name: "Salem", address: { "@type": "PostalAddress", addressLocality: "Salem", addressRegion: "NH", addressCountry: "US" } },
+    { "@type": "City", name: "Derry", address: { "@type": "PostalAddress", addressLocality: "Derry", addressRegion: "NH", addressCountry: "US" } },
+    { "@type": "City", name: "Concord", address: { "@type": "PostalAddress", addressLocality: "Concord", addressRegion: "NH", addressCountry: "US" } },
+    { "@type": "City", name: "Portsmouth", address: { "@type": "PostalAddress", addressLocality: "Portsmouth", addressRegion: "NH", addressCountry: "US" } },
     { "@type": "City", name: "Providence", address: { "@type": "PostalAddress", addressLocality: "Providence", addressRegion: "RI", addressCountry: "US" } },
     { "@type": "City", name: "Newport", address: { "@type": "PostalAddress", addressLocality: "Newport", addressRegion: "RI", addressCountry: "US" } },
+    { "@type": "City", name: "Warwick", address: { "@type": "PostalAddress", addressLocality: "Warwick", addressRegion: "RI", addressCountry: "US" } },
+    { "@type": "City", name: "Hartford", address: { "@type": "PostalAddress", addressLocality: "Hartford", addressRegion: "CT", addressCountry: "US" } },
+    { "@type": "City", name: "New Haven", address: { "@type": "PostalAddress", addressLocality: "New Haven", addressRegion: "CT", addressCountry: "US" } },
+    { "@type": "City", name: "Portland", address: { "@type": "PostalAddress", addressLocality: "Portland", addressRegion: "ME", addressCountry: "US" } },
+    { "@type": "City", name: "Charlotte", address: { "@type": "PostalAddress", addressLocality: "Charlotte", addressRegion: "NC", addressCountry: "US" } },
+    { "@type": "City", name: "Raleigh", address: { "@type": "PostalAddress", addressLocality: "Raleigh", addressRegion: "NC", addressCountry: "US" } },
+    { "@type": "City", name: "Durham", address: { "@type": "PostalAddress", addressLocality: "Durham", addressRegion: "NC", addressCountry: "US" } },
     { "@type": "State", name: "Massachusetts", address: { "@type": "PostalAddress", addressRegion: "MA", addressCountry: "US" } },
-    { "@type": "State", name: "Rhode Island", address: { "@type": "PostalAddress", addressRegion: "RI", addressCountry: "US" } },
     { "@type": "State", name: "New Hampshire", address: { "@type": "PostalAddress", addressRegion: "NH", addressCountry: "US" } },
+    { "@type": "State", name: "Rhode Island", address: { "@type": "PostalAddress", addressRegion: "RI", addressCountry: "US" } },
+    { "@type": "State", name: "Connecticut", address: { "@type": "PostalAddress", addressRegion: "CT", addressCountry: "US" } },
+    { "@type": "State", name: "Maine", address: { "@type": "PostalAddress", addressRegion: "ME", addressCountry: "US" } },
+    { "@type": "State", name: "Vermont", address: { "@type": "PostalAddress", addressRegion: "VT", addressCountry: "US" } },
+    { "@type": "State", name: "North Carolina", address: { "@type": "PostalAddress", addressRegion: "NC", addressCountry: "US" } },
     { "@type": "Country", name: "US" },
   ];
 }
@@ -1799,6 +1834,11 @@ function organizationSchemaNode() {
       "Event Equipment Rentals Boston, MA",
       "Sound Equipment in MA",
       "Sound System Services in MA",
+      "Commercial Sound Equipment in MA",
+      "Bulk AV Rental",
+      "Line Array Speaker Rental",
+      "Concert Speaker Rentals",
+      "Audio Visual Rentals Near Me",
       "Corporate Event AV Production",
       "Delegate & Push-to-Talk Microphone Rental",
       "Speaker & PA System Rental",
@@ -1811,6 +1851,20 @@ function organizationSchemaNode() {
       "Camera Rentals Boston",
       "Hybrid Live Streaming Support",
     ],
+    parentOrganization: {
+      "@type": "EntertainmentBusiness",
+      "@id": "https://nextlevelgamingevents.com/#organization",
+      name: "Next Level Gaming & Novelties",
+      url: "https://nextlevelgamingevents.com/",
+      telephone: "+1-978-601-5473",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Hudson",
+        addressRegion: "NH",
+        postalCode: "03051",
+        addressCountry: "US",
+      },
+    },
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -2172,7 +2226,7 @@ function renderServicePage(spec) {
                         shippingDestination: {
                           "@type": "DefinedRegion",
                           addressCountry: "US",
-                          addressRegion: ["MA", "RI", "NH"],
+                          addressRegion: ["MA", "NH", "RI", "CT", "ME", "VT", "NC"],
                         },
                         deliveryTime: {
                           "@type": "ShippingDeliveryTime",
@@ -2401,6 +2455,10 @@ function renderServicesDirectory() {
       q: "Can I rent sound equipment for a wedding, corporate conference, or outdoor movie night in one package?",
       a: "Yes. You can bundle wedding ceremony and reception sound systems with wireless mics, uplighting, cold sparklers, and dry ice cloud fog, or combine corporate conference room sound systems with delegate mics, laser projectors, LED video walls, and 4K hybrid live streaming in a single itemized quote.",
     },
+    {
+      q: "Do you offer bulk AV rental discounts for multi-room conferences, universities, and multi-day festivals?",
+      a: "Yes. We provide volume bulk AV rental pricing for multi-breakout corporate conferences, college orientations, municipal festivals, and multi-day productions across Boston, Massachusetts, New Hampshire, and Rhode Island—with single-invoice billing, COIs, and approved corporate/university Net-30 terms.",
+    },
   ];
   const schemaGraph = {
     "@context": "https://schema.org",
@@ -2505,8 +2563,8 @@ ${cards}
         </section>
 
         <section class="seo-guide-box" aria-labelledby="avDirectoryGuideHeading">
-          <h2 id="avDirectoryGuideHeading">Full-Service Audio-Visual Equipment Rental &amp; Sound System Services in Boston, MA &amp; RI</h2>
-          <p>Looking to <strong>rent AV equipment near me</strong>, compare <strong>AV companies near me</strong>, or book a dependable <strong>audio-visual equipment rental</strong>, <strong>audio visual equipment rental service</strong>, or <strong>event equipment rentals in Boston, MA</strong>? Beantown Audio Rentals (your local <strong>Boston audio rentals</strong> partner) supplies bench-tested commercial <strong>audio equipment rentals</strong>, video displays, lighting, staging, and special effects hardware from a single itemized quote builder. Whether you need turnkey <strong>sound system services in MA</strong>, a complete <a href="/audio">PA system rental or audio system rental</a> ($199+), a standalone <a href="/services/speaker-rentals">speaker rental or sound equipment rental</a> ($65+), <a href="/microphone-rentals">Shure QLX-D wireless, Countryman &amp; push-to-talk delegate microphones</a> ($20–$65), or a <a href="/services/audio-mixers">Behringer X32 digital mixing console</a> ($150), every unit ships with stands, power drops, and redundant XLR/HDMI interconnects.</p>
+          <h2 id="avDirectoryGuideHeading">Full-Service Audio-Visual Equipment Rental, Bulk AV Rental &amp; Sound System Services in MA &amp; RI</h2>
+          <p>Looking for <strong>audio visual rentals near me</strong>, to <strong>rent AV equipment near me</strong>, compare <strong>AV companies near me</strong>, or schedule a multi-room <strong>bulk AV rental</strong>, <strong>audio-visual equipment rental</strong>, <strong>audio visual equipment rental service</strong>, or <strong>event equipment rentals in Boston, MA</strong>? Beantown Audio Rentals (your local <strong>Boston audio rentals</strong> partner) supplies bench-tested <strong>commercial sound equipment in MA</strong>, <strong>audio equipment rentals</strong>, video displays, lighting, staging, and special effects hardware from a single itemized quote builder. Whether you need turnkey <strong>sound system services in MA</strong>, a complete <a href="/audio">PA system rental or audio system rental</a> ($199+), a standalone <a href="/services/speaker-rentals">speaker rental, line array speaker rental, or concert speaker rentals</a> ($65+), <a href="/microphone-rentals">Shure QLX-D wireless, Countryman &amp; push-to-talk delegate microphones</a> ($20–$65), or a <a href="/services/audio-mixers">Behringer X32 digital mixing console</a> ($150), every unit ships with stands, power drops, and redundant XLR/HDMI interconnects.</p>
           <p>Planning to <a href="/services/wedding-av-rentals">rent sound equipment for a wedding</a> or stage a major corporate summit? Combine <a href="/services/projector-rentals">5,000+ lumen HD laser projectors &amp; Fast-Fold screens</a>, <a href="/services/tv-rentals">65&Prime; &amp; 75&Prime; 4K rolling TV monitors</a>, <a href="/services/indoorledwall">2.67mm fine-pitch indoor LED video walls &amp; LED screen rental in Boston</a>, <a href="/services/ledtrailers">daylight-visible mobile LED trailers</a>, <a href="/services/outdoor-movies">12ft–40ft inflatable outdoor movie screens with projector &amp; speakers</a>, <a href="/services/event-lighting">cord-free battery uplighting</a>, <a href="/services/cold-sparklers">indoor-safe cold spark machine rental &amp; cold sparklers</a>, and <a href="/services/dry-ice-machine">Dancing on a Cloud dry ice machine rental</a>—backed by self-pickup or full delivery, setup, soundcheck, and on-site engineers across <a href="/services/corporate-events">Boston corporate meetings</a>, <a href="/services/wedding-av-rentals">New England weddings</a>, and <a href="/services/rhode-island-av-rentals">Rhode Island events</a>.</p>
         </section>
 
@@ -2631,7 +2689,7 @@ ${commonHeader({ active: "about" })}
           <p>Beantown Audio Rentals was founded to replace confusing technical jargon and unreliable rental gear with tested, commercial-grade equipment and transparent support. Whether you are planning a corporate town hall in Boston's Seaport, a panel or commencement in Cambridge, a Back Bay ballroom wedding, a block party in Somerville, or an outdoor movie screening in Massachusetts or Rhode Island, we treat every show—big or small—with the same precision.</p>
           <p>“An event feels calm when someone has already met its worst day. At Beantown, we prepare for every variable so your event runs effortlessly.” — Calvin Reid, Founder</p>
           <p>Our full-service <a href="/services">audio-visual equipment rental</a> inventory covers complete <a href="/audio">audio equipment rentals, PA system rentals &amp; audio system rentals</a>, <a href="/services/speaker-rentals">powered speaker rentals &amp; sound equipment rental</a>, <a href="/services/subwoofer-rentals">18&Prime; subwoofers</a>, <a href="/microphone-rentals">Shure wireless, Countryman &amp; delegate push-to-talk microphones</a>, <a href="/services/wedding-av-rentals">renting sound equipment for a wedding</a>, <a href="/services/corporate-events">corporate meetings AV support &amp; conference room sound systems in MA</a>, <a href="/services/audio-mixers">Behringer X32 &amp; Allen &amp; Heath digital mixers</a>, <a href="/services/dj-equipment-rentals">Pioneer CDJ-3000s &amp; DJ equipment rentals in Boston</a>, <a href="/services/projector-rentals">HD laser projectors &amp; Fast-Fold screens</a>, <a href="/services/tv-rentals">65&Prime; &amp; 75&Prime; 4K TV displays</a>, <a href="/services/indoorledwall">indoor 2.67mm LED video walls</a>, <a href="/services/ledtrailers">outdoor LED trailers</a>, <a href="/services/outdoor-movies">inflatable movie screens with projector &amp; speakers</a>, <a href="/services/photo-booth">360 &amp; Magic Mirror photo booths</a>, <a href="/services/silent-disco">silent disco packs</a>, <a href="/services/event-lighting">wireless uplighting</a>, <a href="/services/cold-sparklers">indoor-safe cold sparklers</a>, <a href="/services/dry-ice-machine">dry ice cloud fog</a>, <a href="/services/live-streaming">multi-camera live streaming kits</a>, and <a href="/services/rhode-island-av-rentals">Rhode Island event AV rentals</a>.</p>
-          <p>Whether you are looking to <strong>rent AV equipment near me</strong> for self-pickup or need complete <strong>sound system services in MA</strong> with white-glove delivery and FOH engineers, every microphone, powered speaker, projector, LED cabinet, and cable undergoes bench inspection between events so cables tape flat and shows run on time. Call or text our Boston desk daily at <a href="tel:+19786015473">(978) 601-5473</a> or email <a href="mailto:info@beantownaudiorentals.com">info@beantownaudiorentals.com</a>.</p>
+          <p>Whether you are looking to <strong>rent AV equipment near me</strong> for self-pickup, coordinate a multi-room <strong>bulk AV rental</strong>, or need complete <strong>sound system services in MA</strong> with white-glove delivery and FOH engineers, every microphone, powered speaker, projector, LED cabinet, and cable undergoes bench inspection between events so cables tape flat and shows run on time. Planning interactive campus, school, or corporate attractions alongside your AV production? Our sister event company, <a href="https://nextlevelgamingevents.com/" target="_blank" rel="noopener">Next Level Gaming &amp; Novelties</a> (headquartered in Hudson, NH with regional branches in Massachusetts and North Carolina), produces live gaming arenas, VR arcades, sim racing, glow parks, and custom novelty bars across New England and the East Coast. Call or text our Boston desk daily at <a href="tel:+19786015473">(978) 601-5473</a> or email <a href="mailto:info@beantownaudiorentals.com">info@beantownaudiorentals.com</a>.</p>
           <div class="seo-areas-pill-row">
             <span class="seo-area-pill">Boston Proper &amp; Seaport</span>
             <span class="seo-area-pill">Cambridge &amp; Somerville</span>
@@ -3335,10 +3393,21 @@ function cleanupMovedLegacyFiles() {
 }
 
 function writeSitemap() {
-  const today = new Date().toISOString().slice(0, 10);
+  const UPDATED_TODAY_PATHS = new Set([
+    "/",
+    "/services",
+    "/about",
+    "/audio",
+    "/services/speaker-rentals",
+    "/services/massachusetts-av-rentals",
+  ]);
+  const UPDATED_DATE = "2026-12-07";
+  const BASELINE_DATE = "2026-12-03";
+  const lastmodFor = (urlPath) => (UPDATED_TODAY_PATHS.has(urlPath) ? UPDATED_DATE : BASELINE_DATE);
   const urls = [
     {
       loc: `${DOMAIN}/`,
+      lastmod: lastmodFor("/"),
       priority: "1.0",
       freq: "weekly",
       images: [
@@ -3346,9 +3415,9 @@ function writeSitemap() {
         { loc: `${DOMAIN}/assets/beantown/hero-movie-rig.png`, title: "Boston Outdoor Movie Screen & Laser Projector Rental" },
       ],
     },
-    { loc: `${DOMAIN}/services`, priority: "0.9", freq: "weekly", images: [{ loc: OG_IMAGE, title: "Beantown Audio Rentals Boston Event AV Gear" }] },
-    { loc: `${DOMAIN}/about`, priority: "0.8", freq: "monthly", images: [] },
-    { loc: `${DOMAIN}/contact`, priority: "0.8", freq: "monthly", images: [] },
+    { loc: `${DOMAIN}/services`, lastmod: lastmodFor("/services"), priority: "0.9", freq: "weekly", images: [{ loc: OG_IMAGE, title: "Beantown Audio Rentals Boston Event AV Gear" }] },
+    { loc: `${DOMAIN}/about`, lastmod: lastmodFor("/about"), priority: "0.8", freq: "monthly", images: [] },
+    { loc: `${DOMAIN}/contact`, lastmod: lastmodFor("/contact"), priority: "0.8", freq: "monthly", images: [] },
     ...SERVICE_PAGES.map((p) => {
       const pageItems = getItemsForPage(p);
       const imgs = [];
@@ -3361,6 +3430,7 @@ function writeSitemap() {
       }
       return {
         loc: `${DOMAIN}${p.urlPath}`,
+        lastmod: lastmodFor(p.urlPath),
         priority: ["speaker-rentals", "audio", "dj-equipment-rentals", "projector-rentals", "cold-sparklers", "indoorledwall", "microphone-rentals", "corporate-events", "outdoor-movies", "rhode-island-av-rentals", "dry-ice-machine", "wedding-av-rentals", "av-rental-pricing", "cambridge-somerville-av-rentals", "massachusetts-av-rentals", "worcester-metrowest-av-rentals", "cape-cod-south-shore-av-rentals"].includes(p.slug) ? "0.9" : "0.8",
         freq: "weekly",
         images: imgs,
@@ -3374,7 +3444,7 @@ ${urls
   .map(
     (u) => `  <url>
     <loc>${u.loc}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${u.lastmod}</lastmod>
     <changefreq>${u.freq}</changefreq>
     <priority>${u.priority}</priority>${
       u.images && u.images.length
