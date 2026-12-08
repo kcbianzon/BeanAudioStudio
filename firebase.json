@@ -241,7 +241,7 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:services/)?outdoor-movie-screen-rentals?/?$",
+        "regex": "(?i)^/(?:services/)?(?:outdoor-movie-screen-rentals?|backyard-movie-night(?:-package)?(?:-rental)?(?:-ri)?)/?$",
         "destination": "/services/outdoor-movies",
         "type": 301
       },
@@ -311,8 +311,13 @@
         "type": 301
       },
       {
-        "regex": "(?i)^/(?:rhode-island(?:-av-rentals?)?|ri-av-rentals?|providence-(?:av|speaker)-rentals?|services/ri-av-rentals?)/?$",
+        "regex": "(?i)^/(?:rhode-island(?:-av-rentals?)?|ri-av-rentals?|audio-equipment-rentals?-(?:ri|rhode-island)|providence-(?:av|speaker)-rentals?|services/ri-av-rentals?)/?$",
         "destination": "/services/rhode-island-av-rentals",
+        "type": 301
+      },
+      {
+        "regex": "(?i)^/(?:amplifiers?-rentals?|pa-amplifiers?-rentals?)/?$",
+        "destination": "/audio",
         "type": 301
       },
       {
